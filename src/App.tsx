@@ -14,6 +14,7 @@ import { AuthProvider } from './context/AuthContext'
 import { useAuth } from './context/auth'
 import { isOwnerEmail } from './lib/owner'
 import { useApplications } from './hooks/useApplications'
+import { useProfile } from './hooks/useProfile'
 import { useQueue } from './hooks/useQueue'
 import type { ApplicationStatus } from './types'
 
@@ -62,10 +63,15 @@ function Dashboard({ user }: { user: User }) {
     updateStatus: updateQueueStatus,
     removeItem: removeQueueItem,
   } = useQueue(user.uid)
+  // The user's own profile — the Add Application form defaults its
+  // "Resume used" field to the resume file name stored here.
+  const { profile } = useProfile(user.uid)
   const { signOut } = useAuth()
-  // The Claude-powered sections are fed by public JSON files containing
-  // Rakesh's personal application data — they render only on his own
-  // account, never for other signed-in users.
+  // The stats strip and the Applied by Muse section are fed by public
+  // JSON files containing Rakesh's personal application data — they render
+  // only on his own account, never for other signed-in users. The Latest
+  // Jobs feed is public postings, so it renders for everyone; the section
+  // itself hides Rakesh's per-job application status from other users.
   const isOwner = isOwnerEmail(user.email)
   const [statusFilter, setStatusFilter] = useState<ApplicationStatus | 'All'>('All')
   const [query, setQuery] = useState('')
@@ -153,7 +159,11 @@ function Dashboard({ user }: { user: User }) {
 
         {isOwner ? <ClaudeStatsStrip /> : null}
 
-        {isOwner ? <LatestJobsSection /> : null}
+        <LatestJobsSection
+          isOwner={isOwner}
+          queueItems={queueItems}
+          onAddQueueItem={addQueueItem}
+        />
 
         <section
           aria-label="Application stats"
@@ -181,7 +191,11 @@ function Dashboard({ user }: { user: User }) {
           />
         </section>
 
-        <AddApplicationForm onAdd={addApplication} />
+        <AddApplicationForm
+          onAdd={addApplication}
+          profileResumeFileName={profile?.resumeFileName ?? null}
+          isOwner={isOwner}
+        />
 
         <section className="space-y-4">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">

@@ -1,14 +1,31 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { DEFAULT_RESUME_LABEL, type Application } from '../types'
 
 interface AddApplicationFormProps {
   onAdd: (app: Application) => void
+  /**
+   * File name of the resume stored on the signed-in user's own profile
+   * (`users/{uid}/profile/main`), or null when they haven't uploaded one.
+   */
+  profileResumeFileName?: string | null
+  /** True when the signed-in user is the dashboard owner (Rakesh). */
+  isOwner?: boolean
 }
 
 const inputClass =
   'w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-zinc-900 focus:outline-none'
 
-export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
+export function AddApplicationForm({
+  onAdd,
+  profileResumeFileName,
+  isOwner,
+}: AddApplicationFormProps) {
+  // The "Resume used" default belongs to the signed-in user: the resume
+  // file name from their own profile when they have uploaded one, the
+  // standard file name on the owner's account, and nothing (just a
+  // placeholder) for anyone else — never another user's file name.
+  const defaultResumeLabel =
+    profileResumeFileName || (isOwner ? DEFAULT_RESUME_LABEL : '')
   const [company, setCompany] = useState('')
   const [role, setRole] = useState('')
   const [location, setLocation] = useState('')
@@ -18,8 +35,23 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
   )
   const [jobId, setJobId] = useState('')
   const [link, setLink] = useState('')
-  const [resume, setResume] = useState(DEFAULT_RESUME_LABEL)
+  const [resume, setResume] = useState(defaultResumeLabel)
   const [error, setError] = useState('')
+  // The default is only an initial value: once the user types their own
+  // text it is never overridden. `appliedDefault` remembers the last
+  // auto-filled value so a profile that loads (or changes) after mount
+  // can still fill a field the user hasn't touched.
+  const resumeEdited = useRef(false)
+  const appliedDefault = useRef(defaultResumeLabel)
+
+  useEffect(() => {
+    if (resumeEdited.current) return
+    if (resume !== '' && resume !== appliedDefault.current) return
+    if (defaultResumeLabel && defaultResumeLabel !== resume) {
+      setResume(defaultResumeLabel)
+    }
+    appliedDefault.current = defaultResumeLabel
+  }, [defaultResumeLabel, resume])
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
@@ -38,7 +70,7 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
       status: 'Applied',
       jobId: jobId.trim() || '—',
       link: link.trim() || '#',
-      resume: resume.trim() || DEFAULT_RESUME_LABEL,
+      resume: resume.trim() || defaultResumeLabel || '—',
     })
     setCompany('')
     setRole('')
@@ -46,7 +78,9 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
     setPay('')
     setJobId('')
     setLink('')
-    setResume(DEFAULT_RESUME_LABEL)
+    setResume(defaultResumeLabel)
+    appliedDefault.current = defaultResumeLabel
+    resumeEdited.current = false
     setError('')
   }
 
@@ -129,8 +163,14 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
           <input
             className={`${inputClass} mt-1`}
             value={resume}
-            onChange={(e) => setResume(e.target.value)}
-            placeholder={DEFAULT_RESUME_LABEL}
+            onChange={(e) => {
+              const value = e.target.value
+              setResume(value)
+              if (value !== appliedDefault.current) {
+                resumeEdited.current = true
+              }
+            }}
+            placeholder={defaultResumeLabel || 'Your_Resume.pdf'}
           />
         </label>
       </div>

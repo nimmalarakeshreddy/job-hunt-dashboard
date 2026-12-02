@@ -110,8 +110,10 @@ export type LatestJobStatus = 'Applied' | 'Available' | 'Needs attention'
 /**
  * One fresh job posting as published in the public `muse-jobs.json` file at
  * the site root. Read-only — Muse republishes this file from its daily
- * fetch; jobs not yet applied to get an "Apply with Muse" button that opens
- * a prefilled GitHub issue Muse picks up.
+ * fetch. The `status` reflects Rakesh's applications and is shown only to
+ * him (his Apply button opens a prefilled GitHub issue Muse picks up);
+ * other signed-in users see the same postings as a plain list, and their
+ * Apply button adds the job to their own To Apply Queue.
  */
 export interface LatestJob {
   company: string

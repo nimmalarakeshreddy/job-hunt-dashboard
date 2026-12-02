@@ -30,7 +30,10 @@ function toFirestoreData(app: Application): DocumentData {
     status: app.status,
     jobId: app.jobId,
     link: app.link,
-    resume: app.resume || DEFAULT_RESUME_LABEL,
+    // The form always supplies a resume label (the user's own profile
+    // file name, the owner's standard name, or '—'); never substitute
+    // the owner's file name for another user's application.
+    resume: app.resume || '—',
   }
   // Firestore rejects `undefined`, so only include notes when present.
   if (app.notes !== undefined) data.notes = app.notes
