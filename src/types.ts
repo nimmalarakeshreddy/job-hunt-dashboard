@@ -44,3 +44,33 @@ export const STATUSES: ApplicationStatus[] = [
   'Closed',
   'Skipped',
 ]
+
+export type QueueStatus = 'Queued' | 'Applied' | 'Skipped' | 'Blocked'
+
+/**
+ * A job the user wants to apply to, saved in the To Apply Queue
+ * (`users/{uid}/queue`). Rakesh copies the still-queued items into his
+ * Muse, which applies to them in the daily run; the item is
+ * then marked Applied here.
+ */
+export interface QueueItem {
+  id: string
+  company: string
+  role: string
+  /** Link to the job posting. Required, must start with http. */
+  jobUrl: string
+  location?: string
+  /** Pay as listed on the posting, e.g. "$81/hr". */
+  pay?: string
+  notes?: string
+  status: QueueStatus
+  /** ISO timestamp of when the job was added to the queue. */
+  createdAt: string
+}
+
+export const QUEUE_STATUSES: QueueStatus[] = [
+  'Queued',
+  'Applied',
+  'Skipped',
+  'Blocked',
+]

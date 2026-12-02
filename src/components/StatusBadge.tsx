@@ -1,4 +1,5 @@
 const STATUS_STYLES: Record<string, string> = {
+  Queued: 'bg-indigo-100 text-indigo-800',
   Applied: 'bg-sky-100 text-sky-800',
   Interview: 'bg-violet-100 text-violet-800',
   Offer: 'bg-emerald-100 text-emerald-800',

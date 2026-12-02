@@ -3,11 +3,13 @@ import type { User } from 'firebase/auth'
 import { AddApplicationForm } from './components/AddApplicationForm'
 import { ApplicationTable } from './components/ApplicationTable'
 import { LoginScreen } from './components/LoginScreen'
+import { QueueSection } from './components/QueueSection'
 import { StatCard } from './components/StatCard'
 import { StatusFilter } from './components/StatusFilter'
 import { AuthProvider } from './context/AuthContext'
 import { useAuth } from './context/auth'
 import { useApplications } from './hooks/useApplications'
+import { useQueue } from './hooks/useQueue'
 import type { ApplicationStatus } from './types'
 
 function startOfWeek(date: Date) {
@@ -47,6 +49,14 @@ function Root() {
 function Dashboard({ user }: { user: User }) {
   const { applications, loading, error, addApplication, updateStatus, removeApplication } =
     useApplications(user.uid)
+  const {
+    items: queueItems,
+    loading: queueLoading,
+    error: queueError,
+    addItem: addQueueItem,
+    updateStatus: updateQueueStatus,
+    removeItem: removeQueueItem,
+  } = useQueue(user.uid)
   const { signOut } = useAuth()
   const [statusFilter, setStatusFilter] = useState<ApplicationStatus | 'All'>('All')
   const [query, setQuery] = useState('')
@@ -192,6 +202,15 @@ function Dashboard({ user }: { user: User }) {
             changes and deletions are saved to your account automatically.
           </p>
         </section>
+
+        <QueueSection
+          items={queueItems}
+          loading={queueLoading}
+          error={queueError}
+          onAdd={addQueueItem}
+          onStatusChange={updateQueueStatus}
+          onDelete={removeQueueItem}
+        />
       </main>
 
       <footer className="border-t border-zinc-200 bg-white">

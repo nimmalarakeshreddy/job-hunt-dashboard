@@ -27,6 +27,34 @@ devices.
 - **Private cloud storage** — data lives in Firestore under your own user
   account (`users/{your-uid}/applications`), protected by security rules
   so only you can read or write it.
+- **To Apply Queue** — save jobs you want to apply to, then copy them out
+  as a plain-text list and paste them to Muse, which applies on your
+  behalf. See the next section.
+
+## To Apply Queue
+
+The queue is for jobs you have found but not yet applied to. Each signed-in
+user has their own queue, stored in Firestore at `users/{your-uid}/queue`
+under the same security rules as applications, and it starts empty.
+
+1. **Add a job** — paste the posting link (required, must start with
+   `http`), plus the company and role, and optionally location, pay and
+   notes. New items start with the status **Queued**.
+2. **Copy queue for Muse** — the button copies every item still in
+   **Queued** status to the clipboard as a plain-text list, one job per
+   line:
+
+   ```
+   Acme Corp — Frontend Engineer — https://example.com/jobs/123 (Austin, TX (Remote) · $80/hr)
+   ```
+
+   Location and pay are included in brackets when present.
+3. **Paste it into your Muse** — Muse applies to each queued job
+   in the daily run, tailoring the resume to each posting.
+4. **Mark the outcome here** — set each item to **Applied** once Muse
+   has submitted it, or **Skipped** if you changed your mind. Items can
+   also be marked **Blocked** (e.g. the portal needs something only you
+   can do) or deleted.
 
 ## Why the "Resume used" column?
 
@@ -212,6 +240,8 @@ src/
   hooks/
     useApplications.ts       Firestore subscription per user + one-time
                              localStorage migration
+    useQueue.ts              Firestore subscription per user for the
+                             To Apply Queue (users/{uid}/queue)
   components/
     LoginScreen.tsx          Sign-in / sign-up / Google + not-configured note
     StatCard.tsx             A single stat card
@@ -219,6 +249,10 @@ src/
     StatusBadge.tsx          Coloured status pill
     ApplicationTable.tsx     Searchable, filterable table (incl. Resume used)
     AddApplicationForm.tsx   Form to add an application (incl. resume used)
+    QueueSection.tsx         To Apply Queue: helper text, copy-for-Muse
+                             button, add form and list
+    AddQueueItemForm.tsx     Form to add a job to the queue
+    QueueList.tsx            Queue table with status + mark applied/skip/delete
 ```
 
 ## License
