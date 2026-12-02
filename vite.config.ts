@@ -4,5 +4,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/job-hunt-dashboard/',
   plugins: [react(), tailwindcss()],
 })
