@@ -22,8 +22,18 @@ export interface Application {
   jobId: string
   /** Link to the job posting or the employer portal page. */
   link: string
+  /**
+   * Which resume was used for this application. Every tailored version is
+   * uploaded under the same file name (Rakesh_Reddy_Nimmala_Resume.pdf), so
+   * this label records the tailored variant, e.g.
+   * "Tailored — ML Technologies UI Developer".
+   */
+  resume: string
   notes?: string
 }
+
+/** Resume label used when an application has no tailored variant recorded. */
+export const DEFAULT_RESUME_LABEL = 'Rakesh_Reddy_Nimmala_Resume.pdf'
 
 export const STATUSES: ApplicationStatus[] = [
   'Applied',

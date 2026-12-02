@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { Application } from '../types'
+import { DEFAULT_RESUME_LABEL, type Application } from '../types'
 
 interface AddApplicationFormProps {
   onAdd: (app: Application) => void
@@ -18,6 +18,7 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
   )
   const [jobId, setJobId] = useState('')
   const [link, setLink] = useState('')
+  const [resume, setResume] = useState(DEFAULT_RESUME_LABEL)
   const [error, setError] = useState('')
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -37,6 +38,7 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
       status: 'Applied',
       jobId: jobId.trim() || '—',
       link: link.trim() || '#',
+      resume: resume.trim() || DEFAULT_RESUME_LABEL,
     })
     setCompany('')
     setRole('')
@@ -44,6 +46,7 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
     setPay('')
     setJobId('')
     setLink('')
+    setResume(DEFAULT_RESUME_LABEL)
     setError('')
   }
 
@@ -54,8 +57,7 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
     >
       <h2 className="text-base font-semibold text-zinc-900">Add an application</h2>
       <p className="mt-0.5 text-sm text-zinc-500">
-        New entries are saved in your browser (localStorage) alongside the
-        seeded applications.
+        New entries are saved to your account and sync across your devices.
       </p>
       <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         <label className="block text-sm font-medium text-zinc-700">
@@ -112,7 +114,7 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
             placeholder="J57209"
           />
         </label>
-        <label className="block text-sm font-medium text-zinc-700 sm:col-span-2 lg:col-span-3">
+        <label className="block text-sm font-medium text-zinc-700 sm:col-span-2 lg:col-span-2">
           Job link
           <input
             type="url"
@@ -120,6 +122,15 @@ export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
             value={link}
             onChange={(e) => setLink(e.target.value)}
             placeholder="https://example.com/jobs/123"
+          />
+        </label>
+        <label className="block text-sm font-medium text-zinc-700">
+          Resume used
+          <input
+            className={`${inputClass} mt-1`}
+            value={resume}
+            onChange={(e) => setResume(e.target.value)}
+            placeholder={DEFAULT_RESUME_LABEL}
           />
         </label>
       </div>

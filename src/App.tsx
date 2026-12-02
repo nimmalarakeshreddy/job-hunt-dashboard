@@ -1,8 +1,12 @@
 import { useMemo, useState } from 'react'
+import type { User } from 'firebase/auth'
 import { AddApplicationForm } from './components/AddApplicationForm'
 import { ApplicationTable } from './components/ApplicationTable'
+import { LoginScreen } from './components/LoginScreen'
 import { StatCard } from './components/StatCard'
 import { StatusFilter } from './components/StatusFilter'
+import { AuthProvider } from './context/AuthContext'
+import { useAuth } from './context/auth'
 import { useApplications } from './hooks/useApplications'
 import type { ApplicationStatus } from './types'
 
@@ -15,8 +19,35 @@ function startOfWeek(date: Date) {
 }
 
 export default function App() {
-  const { applications, addApplication, updateStatus, removeApplication, resetToSeed } =
-    useApplications()
+  return (
+    <AuthProvider>
+      <Root />
+    </AuthProvider>
+  )
+}
+
+/** Gate: loading → login screen (signed out) → dashboard (signed in). */
+function Root() {
+  const { user, loading } = useAuth()
+
+  if (loading) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-zinc-50 text-sm text-zinc-500">
+        Loading…
+      </div>
+    )
+  }
+
+  if (!user) return <LoginScreen />
+
+  // Key by uid so switching accounts remounts with a clean state.
+  return <Dashboard key={user.uid} user={user} />
+}
+
+function Dashboard({ user }: { user: User }) {
+  const { applications, loading, error, addApplication, updateStatus, removeApplication } =
+    useApplications(user.uid)
+  const { signOut } = useAuth()
   const [statusFilter, setStatusFilter] = useState<ApplicationStatus | 'All'>('All')
   const [query, setQuery] = useState('')
 
@@ -53,7 +84,7 @@ export default function App() {
       .filter((app) => (statusFilter === 'All' ? true : app.status === statusFilter))
       .filter((app) => {
         if (!q) return true
-        return [app.company, app.role, app.location, app.jobId, app.pay]
+        return [app.company, app.role, app.location, app.jobId, app.pay, app.resume]
           .join(' ')
           .toLowerCase()
           .includes(q)
@@ -64,19 +95,41 @@ export default function App() {
   return (
     <div className="min-h-screen bg-zinc-50 text-zinc-900">
       <header className="border-b border-zinc-200 bg-white">
-        <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
-          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
-            Job Hunt Dashboard
-          </h1>
-          <p className="mt-1 text-sm text-zinc-500">
-            Rakesh Reddy Nimmala — tracking every application, response and
-            follow-up in one place. Seeded with real applications from
-            Dec 1–2, 2026; new entries are stored in your browser.
-          </p>
+        <div className="mx-auto flex max-w-6xl flex-wrap items-start justify-between gap-3 px-4 py-6 sm:px-6">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+              Job Hunt Dashboard
+            </h1>
+            <p className="mt-1 text-sm text-zinc-500">
+              Track every application, the resume you sent with it, every
+              response and follow-up — all in one place.
+            </p>
+          </div>
+          <div className="flex items-center gap-3 text-sm">
+            <span className="max-w-56 truncate text-zinc-600" title={user.email ?? ''}>
+              {user.email}
+            </span>
+            <button
+              type="button"
+              onClick={() => void signOut()}
+              className="rounded-lg border border-zinc-300 bg-white px-3 py-1.5 font-medium text-zinc-800 hover:bg-zinc-50"
+            >
+              Sign out
+            </button>
+          </div>
         </div>
       </header>
 
       <main className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6">
+        {error ? (
+          <p
+            className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700"
+            role="alert"
+          >
+            {error}
+          </p>
+        ) : null}
+
         <section
           aria-label="Application stats"
           className="grid grid-cols-2 gap-4 lg:grid-cols-4"
@@ -122,32 +175,30 @@ export default function App() {
             />
           </div>
 
-          <ApplicationTable
-            applications={visible}
-            onStatusChange={updateStatus}
-            onDelete={removeApplication}
-          />
+          {loading ? (
+            <div className="rounded-xl border border-dashed border-zinc-300 bg-white p-10 text-center text-sm text-zinc-500">
+              Loading your applications…
+            </div>
+          ) : (
+            <ApplicationTable
+              applications={visible}
+              onStatusChange={updateStatus}
+              onDelete={removeApplication}
+            />
+          )}
 
           <p className="text-xs text-zinc-400">
             {visible.length} of {applications.length} applications shown. Status
-            changes and deletions are saved in your browser. Data: 32
-            applications submitted Dec 1–2, 2026, plus 3 blocked and 3 that
-            were never submitted.
-            <button
-              type="button"
-              onClick={resetToSeed}
-              className="ml-2 font-medium text-zinc-500 underline hover:text-zinc-700"
-            >
-              Reset to seed data
-            </button>
+            changes and deletions are saved to your account automatically.
           </p>
         </section>
       </main>
 
       <footer className="border-t border-zinc-200 bg-white">
         <div className="mx-auto max-w-6xl px-4 py-4 text-xs text-zinc-400 sm:px-6">
-          Built with React 18, TypeScript, Vite and Tailwind CSS. Data is
-          stored locally in your browser — nothing leaves your device.
+          Built with React, TypeScript, Vite, Tailwind CSS and Firebase. Your
+          applications live in your own account — only you can see them, and
+          they sync across your devices.
         </div>
       </footer>
     </div>

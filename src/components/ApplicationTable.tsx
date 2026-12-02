@@ -28,7 +28,7 @@ export function ApplicationTable({ applications, onStatusChange, onDelete }: App
 
   return (
     <div className="overflow-x-auto rounded-xl border border-zinc-200 bg-white shadow-sm">
-      <table className="w-full min-w-[900px] border-collapse text-left text-sm">
+      <table className="w-full min-w-[1080px] border-collapse text-left text-sm">
         <thead>
           <tr className="border-b border-zinc-200 bg-zinc-50 text-xs uppercase tracking-wide text-zinc-500">
             <th className="px-4 py-3 font-medium">Company</th>
@@ -38,6 +38,7 @@ export function ApplicationTable({ applications, onStatusChange, onDelete }: App
             <th className="px-4 py-3 font-medium">Date</th>
             <th className="px-4 py-3 font-medium">Status</th>
             <th className="px-4 py-3 font-medium">Job ID / Link</th>
+            <th className="px-4 py-3 font-medium">Resume used</th>
             <th className="px-4 py-3 font-medium">
               <span className="sr-only">Actions</span>
             </th>
@@ -87,6 +88,7 @@ export function ApplicationTable({ applications, onStatusChange, onDelete }: App
                   {app.jobId}
                 </a>
               </td>
+              <td className="min-w-44 px-4 py-3 text-zinc-700">{app.resume}</td>
               <td className="px-4 py-3 text-right">
                 <button
                   type="button"

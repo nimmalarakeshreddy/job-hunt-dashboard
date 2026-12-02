@@ -15,6 +15,11 @@ import type { Application } from '../types'
  *
  * Pay, location, dates and job IDs are exactly as listed in the tracker.
  * "—" means the posting did not list pay.
+ *
+ * The `resume` label for each row comes from the tracker's "Resume used"
+ * column: every application used a file named Rakesh_Reddy_Nimmala_Resume.pdf,
+ * tailored per application and stored in its own folder (e.g.
+ * files/MLTechnologies_UI-Developer/). The label names that tailored variant.
  */
 export const seedApplications: Application[] = [
   // ---- Submitted 2026-12-01 (17) ----
@@ -28,6 +33,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56190',
     link: 'https://machinele.com/apply_now?id=39790',
+    resume: 'Tailored — ML Technologies UI Developer',
   },
   {
     id: 'J54132-2026-12-01',
@@ -39,6 +45,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J54132',
     link: 'https://machinele.com/apply_now?id=37732',
+    resume: 'Tailored — ML Technologies Senior Front-End/React Developer',
   },
   {
     id: 'J55838-2026-12-01',
@@ -50,6 +57,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J55838',
     link: 'https://roboticstechno.com/apply_now?id=39438',
+    resume: 'Tailored — Robotics Technologies UI/UX Engineer',
   },
   {
     id: 'J56907-2026-12-01',
@@ -61,6 +69,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56907',
     link: 'https://machinele.com/view_job?mode=apply&id=40507',
+    resume: 'Tailored — ML Technologies UI Developer',
   },
   {
     id: 'J56667-2026-12-01',
@@ -72,6 +81,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56667',
     link: 'https://machinele.com/view_job?mode=apply&id=40267',
+    resume: 'Tailored — ML Technologies Senior ReactJS Developer / UI Lead',
   },
   {
     id: 'J56591-2026-12-01',
@@ -83,6 +93,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56591',
     link: 'https://machinele.com/view_job?mode=apply&id=40191',
+    resume: 'Tailored — ML Technologies React Developer',
   },
   {
     id: 'J56586-2026-12-01',
@@ -94,6 +105,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56586',
     link: 'https://machinele.com/view_job?mode=apply&id=40186',
+    resume: 'Tailored — ML Technologies ReactJS Developer / UI Lead (Las Vegas)',
   },
   {
     id: 'J56891-2026-12-01',
@@ -105,6 +117,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56891',
     link: 'https://machinele.com/view_job?mode=apply&id=40491',
+    resume: 'Tailored — ML Technologies Angular Node AWS Developer',
   },
   {
     id: 'J56873-2026-12-01',
@@ -116,6 +129,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56873',
     link: 'https://machinele.com/view_job?mode=apply&id=40473',
+    resume: 'Tailored — ML Technologies UX Developer',
   },
   {
     id: 'J56749-2026-12-01',
@@ -127,6 +141,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56749',
     link: 'https://machinele.com/view_job?mode=apply&id=40349',
+    resume: 'Tailored — ML Technologies React JS Web Developer',
   },
   {
     id: 'J56593-2026-12-01',
@@ -138,6 +153,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56593',
     link: 'https://machinele.com/view_job?mode=apply&id=40193',
+    resume: 'Tailored — ML Technologies Web Developer (React.js)',
   },
   {
     id: 'J56540-2026-12-01',
@@ -149,6 +165,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56540',
     link: 'https://machinele.com/view_job?mode=apply&id=40140',
+    resume: 'Tailored — ML Technologies React.js Developer with Next.js',
   },
   {
     id: 'J56465-2026-12-01',
@@ -160,6 +177,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56465',
     link: 'https://machinele.com/view_job?mode=apply&id=40065',
+    resume: 'Tailored — ML Technologies React Web Developer',
   },
   {
     id: 'J56860-2026-12-01',
@@ -171,6 +189,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56860',
     link: 'https://machinele.com/view_job?mode=apply&id=40460',
+    resume: 'Tailored — ML Technologies UI/UX Designer',
   },
   {
     id: 'J56289-2026-12-01',
@@ -182,6 +201,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56289',
     link: 'https://machinele.com/view_job?mode=apply&id=39889',
+    resume: 'Tailored — ML Technologies React.js Frontend Developer',
   },
   {
     id: 'J55988-2026-12-01',
@@ -193,6 +213,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J55988',
     link: 'https://roboticstechno.com/view_job?mode=apply&id=39588',
+    resume: 'Tailored — Robotics Technologies Full Stack Software Engineer',
   },
   {
     id: 'J56847-2026-12-01',
@@ -204,6 +225,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56847',
     link: 'https://machinele.com/view_job?mode=apply&id=40447',
+    resume: 'Tailored — ML Technologies Java FullStack Developer with Angular',
   },
 
   // ---- Submitted 2026-12-02 (15) ----
@@ -217,6 +239,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57209',
     link: 'https://machinele.com/view_job?mode=apply&id=40809',
+    resume: 'Tailored — ML Technologies Angular Developer',
   },
   {
     id: 'J57195-2026-12-02',
@@ -228,6 +251,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57195',
     link: 'https://machinele.com/view_job?mode=apply&id=40795',
+    resume: 'Tailored — ML Technologies Senior Java Full Stack (React & AI)',
   },
   {
     id: 'J57168-2026-12-02',
@@ -239,6 +263,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57168',
     link: 'https://machinele.com/view_job?mode=apply&id=40768',
+    resume: 'Tailored — ML Technologies Senior Front End Developer',
   },
   {
     id: 'J57164-2026-12-02',
@@ -250,6 +275,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57164',
     link: 'https://machinele.com/view_job?mode=apply&id=40764',
+    resume: 'Tailored — ML Technologies Sr Developer AWS Java Full Stack',
   },
   {
     id: 'J57149-2026-12-02',
@@ -261,6 +287,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57149',
     link: 'https://machinele.com/view_job?mode=apply&id=40749',
+    resume: 'Tailored — ML Technologies Senior Angular Developer',
   },
   {
     id: 'J57145-2026-12-02',
@@ -272,6 +299,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57145',
     link: 'https://machinele.com/view_job?mode=apply&id=40745',
+    resume: 'Tailored — ML Technologies Senior React.js Developer',
   },
   {
     id: 'J57129-2026-12-02',
@@ -283,6 +311,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57129',
     link: 'https://machinele.com/view_job?mode=apply&id=40729',
+    resume: 'Tailored — ML Technologies React Developer (J57129)',
     notes: 'Repost of the same client role as J56591 (applied 2026-12-01) under a new job ID.',
   },
   {
@@ -295,6 +324,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57122',
     link: 'https://machinele.com/view_job?mode=apply&id=40722',
+    resume: 'Tailored — ML Technologies UX Developer (J57122)',
     notes: 'Repost of the same client role as J56873 (applied 2026-12-01) under a new job ID.',
   },
   {
@@ -307,6 +337,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57091',
     link: 'https://machinele.com/view_job?mode=apply&id=40691',
+    resume: 'Tailored — ML Technologies React Full Stack Developer',
   },
   {
     id: 'J57053-2026-12-02',
@@ -318,6 +349,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57053',
     link: 'https://machinele.com/view_job?mode=apply&id=40653',
+    resume: 'Tailored — ML Technologies React JS Web Developer (J57053)',
     notes: 'Repost of the same client role as J56749 (applied 2026-12-01) under a new job ID.',
   },
   {
@@ -330,6 +362,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57021',
     link: 'https://machinele.com/view_job?mode=apply&id=40621',
+    resume: 'Tailored — ML Technologies UI/UX Designer & Requirements Specialist',
   },
   {
     id: 'J57014-2026-12-02',
@@ -341,6 +374,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J57014',
     link: 'https://machinele.com/view_job?mode=apply&id=40614',
+    resume: 'Tailored — ML Technologies Node.js / React Developer',
   },
   {
     id: 'J56963-2026-12-02',
@@ -352,6 +386,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56963',
     link: 'https://machinele.com/view_job?mode=apply&id=40563',
+    resume: 'Tailored — ML Technologies Senior React Frontend Engineer',
   },
   {
     id: 'J56952-2026-12-02',
@@ -363,6 +398,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56952',
     link: 'https://machinele.com/view_job?mode=apply&id=40552',
+    resume: 'Tailored — ML Technologies Lead Frontend (React.js)',
   },
   {
     id: 'J56871-2026-12-02',
@@ -374,6 +410,7 @@ export const seedApplications: Application[] = [
     status: 'Applied',
     jobId: 'J56871',
     link: 'https://machinele.com/view_job?mode=apply&id=40471',
+    resume: 'Tailored — ML Technologies NodeJS Developer',
   },
 
   // ---- Blocked — needs action from Rakesh (3) ----
@@ -387,6 +424,7 @@ export const seedApplications: Application[] = [
     status: 'Blocked',
     jobId: 'REQ-00052950',
     link: 'https://intone.com/careers/jobs/?job=REQ-00052950',
+    resume: 'Tailored — Intone Front-End Developer',
     notes: 'Form filled; site reCAPTCHA rejected the automated submit. Needs Rakesh to submit from his own browser.',
   },
   {
@@ -399,6 +437,7 @@ export const seedApplications: Application[] = [
     status: 'Blocked',
     jobId: '1444020133',
     link: 'https://careers.ey.com/ey/job/Raleigh-SDC-UI-Front-End-Engineer-Senior-Raleigh%2C-NC-or-Dallas%2C-TX-NC-27612-2389/1444020133/',
+    resume: 'Tailored — EY Front-End Engineer Senior',
     notes: 'EY Careers sign-in required; no saved login.',
   },
   {
@@ -411,6 +450,7 @@ export const seedApplications: Application[] = [
     status: 'Blocked',
     jobId: 'Workable jLkMYM7A8UD4WB8kWqPV6e',
     link: 'https://jobs.workable.com/view/jLkMYM7A8UD4WB8kWqPV6e/hybrid-senior-frontend-react-engineer-in-seattle-at-modern-family-law',
+    resume: 'Tailored — TalentHop Senior Frontend (Modern Family Law)',
     notes: 'Form filled; Cloudflare "Verify you are human" failed for the automated browser and for Rakesh in person.',
   },
 
@@ -425,6 +465,7 @@ export const seedApplications: Application[] = [
     status: 'Closed',
     jobId: 'J56176',
     link: 'https://visasponsor.jobs/job/angular-ui-developer',
+    resume: 'Tailored — Robotics Technologies Angular UI Developer (not submitted)',
     notes: 'Role rolled off the employer portal before it could be submitted.',
   },
   {
@@ -437,6 +478,7 @@ export const seedApplications: Application[] = [
     status: 'Closed',
     jobId: 'LinkedIn 4488616478',
     link: 'https://relomote.com/jobs/full-stack-developer-f-1-opt-stem-opt-h1b-194263611',
+    resume: 'Tailored — TechLyntra Full-Stack Developer (not submitted)',
     notes: 'Posting closed — no longer accepting applications.',
   },
   {
@@ -449,6 +491,7 @@ export const seedApplications: Application[] = [
     status: 'Skipped',
     jobId: 'J57153',
     link: 'https://machinele.com/apply_now?mode=apply&id=40753&hr_id=3859',
+    resume: '— (no resume built)',
     notes: 'Skipped on quality grounds — no React Native / native mobile experience.',
   },
 ]

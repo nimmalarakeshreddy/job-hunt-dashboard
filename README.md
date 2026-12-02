@@ -1,48 +1,152 @@
 # Job Hunt Dashboard
 
-A dashboard for tracking a job search — every application, response, and
-follow-up in one place. Built by Rakesh Reddy Nimmala as a portfolio project
-while searching for a React / Angular / Front End Engineer role.
+A dashboard for tracking a job search — every application, the resume sent
+with it, every response, and every follow-up in one place. Built by Rakesh
+Reddy Nimmala as a portfolio project while searching for a React / Angular /
+Front End Engineer role.
+
+Each user signs in with their own account, and their applications are stored
+privately in the cloud — nobody else can see them, and they sync across
+devices.
 
 ## What it does
 
+- **Accounts** — sign up / sign in with email + password, or with Google.
+  The dashboard only appears once you are signed in.
 - **Stats at a glance** — total applications, applications this week,
   responses / interviews so far, and the response rate.
 - **Applications table** — company, role, location, pay, date applied,
-  status, and job ID with a link to the posting. Searchable and filterable.
+  status, job ID with a link to the posting, and **which resume was used**
+  for that application. Searchable and filterable.
 - **Status filter chips** — All, Applied, Interview, Offer, Rejected,
   Blocked, Closed, Skipped, with counts.
-- **Add an application** — a form that adds a row to the table.
+- **Add an application** — a form that adds a row to the table, including
+  the resume used (defaults to `Rakesh_Reddy_Nimmala_Resume.pdf`).
 - **Update status inline** — change any application's status from the table
   (e.g. Applied → Interview), or delete a row.
-- **Persistence** — everything is stored in the browser with localStorage.
-  The first visit is seeded with real applications; a "Reset to seed data"
-  button restores them.
+- **Private cloud storage** — data lives in Firestore under your own user
+  account (`users/{your-uid}/applications`), protected by security rules
+  so only you can read or write it.
 
-## Seed data
+## Why the "Resume used" column?
 
-The dashboard ships with Rakesh's real applications from Dec 1–2, 2026:
-32 submitted on employer portals, 3 blocked (needing an action from him),
-and 3 that were never submitted (2 closed postings, 1 skipped on skill
-mismatch). Company, role, location, pay, date, and job ID are copied exactly
-from his application tracker. No applications, salaries, or statuses were
-invented.
+Every tailored resume is uploaded under the same file name
+(`Rakesh_Reddy_Nimmala_Resume.pdf`), but each application actually used a
+different tailored variant, kept in its own folder in the application
+tracker (e.g. `files/MLTechnologies_UI-Developer/`). The label in the table
+records which variant went with which application — e.g.
+"Tailored — ML Technologies UI Developer".
 
 ## Stack
 
-- React 18 + TypeScript
+- React + TypeScript
 - Vite
 - Tailwind CSS v4
-- No backend — data lives in localStorage
+- Firebase Authentication (email/password + Google)
+- Cloud Firestore (per-user data)
 
 ## Run it locally
 
 ```bash
 npm install
+cp .env.example .env   # then fill in your Firebase config — see below
 npm run dev
 ```
 
 Then open the URL Vite prints (usually http://localhost:5173).
+
+## Firebase setup
+
+The app needs a Firebase project. This is a one-time setup (about
+10 minutes), all on the free Spark plan.
+
+### 1. Create the project
+
+1. Go to the [Firebase console](https://console.firebase.google.com) and
+   sign in with a Google account.
+2. Click **Add project**, give it a name (e.g. `job-hunt-dashboard`),
+   and create it. (Google Analytics is optional — you can skip it.)
+
+### 2. Turn on sign-in methods
+
+1. In the project, go to **Build → Authentication → Get started**.
+2. Open the **Sign-in method** tab.
+3. Enable **Email/Password**.
+4. Enable **Google** (pick a support email when asked).
+
+### 3. Authorize your domains
+
+Still in **Authentication**, open **Settings → Authorized domains** and
+make sure these are listed (Google sign-in only works from listed
+domains):
+
+- `localhost` (already there by default)
+- `nimmalarakeshreddy.github.io` — add this so the live GitHub Pages
+  site can sign users in. In general: add the domain of every site you
+  deploy to, without `https://` and without any path.
+
+### 4. Create the Firestore database
+
+1. Go to **Build → Firestore Database → Create database**.
+2. Choose **Start in production mode** and pick a region, then create it.
+3. Open the **Rules** tab, replace the contents with the rules below,
+   and click **Publish**:
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // A user can read and write only their own profile document…
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      // …and everything underneath it (e.g. their applications).
+      match /{document=**} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}
+```
+
+### 5. Register a web app and copy the config
+
+1. On the project overview page, click the **Web** icon (`</>`) to add an
+   app. Nickname it e.g. `job-hunt-dashboard-web` and register it.
+   (Firebase Hosting is optional — skip it; this project deploys to
+   GitHub Pages.)
+2. Firebase shows a `firebaseConfig` object. Copy the six values into a
+   file named `.env` in this project's root (start from the template):
+
+```bash
+cp .env.example .env
+```
+
+```dotenv
+VITE_FIREBASE_API_KEY=AIza...
+VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=your-project
+VITE_FIREBASE_STORAGE_BUCKET=your-project.appspot.com
+VITE_FIREBASE_MESSAGING_SENDER_ID=1234567890
+VITE_FIREBASE_APP_ID=1:1234567890:web:abc123...
+```
+
+3. Restart `npm run dev` (or rebuild). `.env` is git-ignored — never
+   commit it.
+
+> The web config values are not secret keys: they are baked into the
+> built site and identify the project. Your data stays safe because of
+> the Firestore security rules above and the authorized-domains list.
+
+### 6. First sign-in and existing data
+
+- Brand-new users start with an **empty** dashboard and add their own
+  applications.
+- If you used the older, pre-login version of this app in the same
+  browser, your applications were saved in localStorage. The first time
+  you sign in, the app imports that local data into your account once
+  (including which resume each application used) and then deletes the
+  local copy. Nothing is imported twice.
 
 ## Build
 
@@ -57,42 +161,64 @@ Preview it with:
 npm run preview
 ```
 
+If the build was made without a `.env` file, the app still builds and
+runs — the login screen simply shows a "Firebase is not configured"
+message instead of a sign-in form.
+
 ## Deploy to GitHub Pages
 
-1. Push this folder to a GitHub repository (e.g. `job-hunt-dashboard`).
-2. In the repo, go to **Settings → Pages → Build and deployment** and choose
-   **GitHub Actions**.
-3. Add the official Vite deploy workflow, or build locally and publish the
-   `dist/` folder:
+The repo ships a GitHub Actions workflow (`.github/workflows/deploy.yml`)
+that builds and deploys the site on every push to `main`.
 
-   ```bash
-   npm run build
-   npx gh-pages -d dist
-   ```
+1. In the GitHub repo, go to **Settings → Pages → Build and
+   deployment** and choose **GitHub Actions**.
+2. Add the six Firebase values as repository **variables** (not secrets):
+   **Settings → Secrets and variables → Actions → Variables tab → New
+   repository variable**, named exactly `VITE_FIREBASE_API_KEY`,
+   `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`,
+   `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`,
+   and `VITE_FIREBASE_APP_ID`. The workflow passes them to the build.
+3. Make sure `nimmalarakeshreddy.github.io` is in the Firebase
+   Authentication authorized domains (step 3 above), or Google sign-in
+   will be refused on the live site.
+4. Push to `main`. Your dashboard will be live at
+   `https://nimmalarakeshreddy.github.io/job-hunt-dashboard/`.
 
-   (This needs the `gh-pages` package: `npm install -D gh-pages`.)
-4. Your dashboard will be live at
-   `https://<your-username>.github.io/job-hunt-dashboard/`.
+> The app is built with `base: '/job-hunt-dashboard/'` in
+> `vite.config.ts`, matching the Pages sub-path.
 
-> If you deploy under a sub-path, set `base: '/job-hunt-dashboard/'` in
-> `vite.config.ts` before building.
+## Historical seed data
+
+`src/data/seedApplications.ts` still contains Rakesh's real applications
+from Dec 1–2, 2026 (32 submitted, 3 blocked, 3 never submitted), each with
+the resume label taken from his application tracker. It is no longer
+shown to new users — its only remaining job is to label the resume on
+rows imported from the old localStorage data during the one-time
+migration described above.
 
 ## Project structure
 
 ```
 src/
-  App.tsx                  Dashboard page: stats, form, filters, table
-  types.ts                 Application type + status list
+  App.tsx                    Auth gate + dashboard page (stats, form, filters, table)
+  types.ts                   Application type, status list, default resume label
+  lib/
+    firebase.ts              Firebase init from VITE_FIREBASE_* env vars
+  context/
+    auth.ts                  Auth context, useAuth hook, friendly error messages
+    AuthContext.tsx          AuthProvider (tracks the signed-in user)
   data/
-    seedApplications.ts    Real seed applications (Dec 1–2, 2026)
+    seedApplications.ts      Historical applications (Dec 1–2, 2026) + resume labels
   hooks/
-    useApplications.ts     State + localStorage persistence
+    useApplications.ts       Firestore subscription per user + one-time
+                             localStorage migration
   components/
-    StatCard.tsx           A single stat card
-    StatusFilter.tsx       Status filter chips with counts
-    StatusBadge.tsx        Coloured status pill
-    ApplicationTable.tsx   Searchable, filterable table
-    AddApplicationForm.tsx Form to add an application
+    LoginScreen.tsx          Sign-in / sign-up / Google + not-configured note
+    StatCard.tsx             A single stat card
+    StatusFilter.tsx         Status filter chips with counts
+    StatusBadge.tsx          Coloured status pill
+    ApplicationTable.tsx     Searchable, filterable table (incl. Resume used)
+    AddApplicationForm.tsx   Form to add an application (incl. resume used)
 ```
 
 ## License
