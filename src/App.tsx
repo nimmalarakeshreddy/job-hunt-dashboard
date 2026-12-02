@@ -3,13 +3,16 @@ import type { User } from 'firebase/auth'
 import { AddApplicationForm } from './components/AddApplicationForm'
 import { ApplicationTable } from './components/ApplicationTable'
 import { ClaudeApplicationsSection } from './components/ClaudeApplicationsSection'
+import { ClaudeStatsStrip } from './components/ClaudeStatsStrip'
 import { LatestJobsSection } from './components/LatestJobsSection'
 import { LoginScreen } from './components/LoginScreen'
+import { ProfileSetup } from './components/ProfileSetup'
 import { QueueSection } from './components/QueueSection'
 import { StatCard } from './components/StatCard'
 import { StatusFilter } from './components/StatusFilter'
 import { AuthProvider } from './context/AuthContext'
 import { useAuth } from './context/auth'
+import { isOwnerEmail } from './lib/owner'
 import { useApplications } from './hooks/useApplications'
 import { useQueue } from './hooks/useQueue'
 import type { ApplicationStatus } from './types'
@@ -60,6 +63,10 @@ function Dashboard({ user }: { user: User }) {
     removeItem: removeQueueItem,
   } = useQueue(user.uid)
   const { signOut } = useAuth()
+  // The Claude-powered sections are fed by public JSON files containing
+  // Rakesh's personal application data — they render only on his own
+  // account, never for other signed-in users.
+  const isOwner = isOwnerEmail(user.email)
   const [statusFilter, setStatusFilter] = useState<ApplicationStatus | 'All'>('All')
   const [query, setQuery] = useState('')
 
@@ -142,7 +149,11 @@ function Dashboard({ user }: { user: User }) {
           </p>
         ) : null}
 
-        <LatestJobsSection />
+        <ProfileSetup uid={user.uid} isOwner={isOwner} />
+
+        {isOwner ? <ClaudeStatsStrip /> : null}
+
+        {isOwner ? <LatestJobsSection /> : null}
 
         <section
           aria-label="Application stats"
@@ -207,7 +218,7 @@ function Dashboard({ user }: { user: User }) {
           </p>
         </section>
 
-        <ClaudeApplicationsSection />
+        {isOwner ? <ClaudeApplicationsSection /> : null}
 
         <QueueSection
           items={queueItems}

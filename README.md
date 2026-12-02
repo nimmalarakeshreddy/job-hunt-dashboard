@@ -13,6 +13,11 @@ devices.
 
 - **Accounts** — sign up / sign in with email + password, or with Google.
   The dashboard only appears once you are signed in.
+- **Your profile & resume** — the first time you sign in, you set up your
+  own profile (name, contact details, target roles, work-authorization
+  answers) and upload your own resume PDF. Both live privately under your
+  account (`users/{your-uid}/profile/…`); you can edit them, replace the
+  resume, or download the stored resume back at any time.
 - **Stats at a glance** — total applications, applications this week,
   responses / interviews so far, and the response rate.
 - **Applications table** — company, role, location, pay, date applied,
@@ -34,6 +39,27 @@ devices.
   listing the applications Muse submitted in its daily run, each with a
   link to the exact tailored resume PDF that was sent. See
   [Muse sync](#claude-sync).
+
+## For friends / new users
+
+Everyone who signs up gets their **own private account** — your
+applications, queue, profile and resume are stored under your account
+only, and nobody else can see them.
+
+- **Set up your own profile and resume.** The first time you sign in, the
+  dashboard asks you to fill in your profile and upload your own resume
+  PDF (max 700 KB — it is stored in the database, which has a 1 MB
+  document limit). Nothing is shared with or copied from anyone else's
+  account, so you will never be applying with somebody else's resume.
+- **Rakesh's Muse sections are his alone.** The stats strip, the
+  **Latest Jobs** panel and the **Applied by Muse** panel are powered by
+  Rakesh's own Muse and show his personal application data, so they only
+  appear when Rakesh himself is signed in. Other accounts simply don't
+  see them.
+- **Want the same automation?** The dashboard itself is the same for
+  everyone — if you use Muse too, your own Muse can set up the same
+  daily sync (publishing its run results as the same JSON feeds) for your
+  account.
 
 ## To Apply Queue
 
@@ -63,9 +89,12 @@ under the same security rules as applications, and it starts empty.
 ## Muse sync
 
 The **Applied by Muse** panel (in the signed-in dashboard, below your
-personal tracker) is read-only and public: it is not stored in Firestore
-and does not depend on any user account. On mount, the app fetches
-`muse-applications.json` from the site root:
+personal tracker) is read-only. Its data is not stored in Firestore — on
+mount, the app fetches `muse-applications.json` from the site root. The
+file itself is public and contains Rakesh's personal application data,
+so the panel (like the Muse stats strip and the Latest Jobs panel) is
+only rendered on Rakesh's own account — see
+[For friends / new users](#for-friends--new-users):
 
 ```json
 {
@@ -208,8 +237,9 @@ VITE_FIREBASE_APP_ID=1:1234567890:web:abc123...
 
 ### 6. First sign-in and existing data
 
-- Brand-new users start with an **empty** dashboard and add their own
-  applications.
+- Brand-new users start with an **empty** dashboard, set up their own
+  profile and resume (see [For friends / new users](#for-friends--new-users)),
+  and add their own applications.
 - If you used the older, pre-login version of this app in the same
   browser, your applications were saved in localStorage. The first time
   you sign in, the app imports that local data into your account once
@@ -270,9 +300,12 @@ migration described above.
 src/
   App.tsx                    Auth gate + dashboard page (stats, form, filters, table)
   types.ts                   Application + queue types, status lists,
-                             default resume label, Muse sync file types
+                             default resume label, Muse sync file types,
+                             per-user profile + stored resume types
   lib/
     firebase.ts              Firebase init from VITE_FIREBASE_* env vars
+    owner.ts                 Owner account emails — the Muse sections
+                             render only for these accounts
   context/
     auth.ts                  Auth context, useAuth hook, friendly error messages
     AuthContext.tsx          AuthProvider (tracks the signed-in user)
@@ -283,10 +316,15 @@ src/
                              localStorage migration
     useQueue.ts              Firestore subscription per user for the
                              To Apply Queue (users/{uid}/queue)
+    useProfile.ts            Firestore subscription + save for the user's
+                             profile and resume (users/{uid}/profile/…)
     useClaudeApplications.ts Fetches the public muse-applications.json
                              sync file from the site root
   components/
     LoginScreen.tsx          Sign-in / sign-up / Google + not-configured note
+    ProfileSetup.tsx         "Set up your profile" form for new users,
+                             "My Profile" summary card with edit + resume
+                             download for existing users
     StatCard.tsx             A single stat card
     StatusFilter.tsx         Status filter chips with counts
     StatusBadge.tsx          Coloured status pill

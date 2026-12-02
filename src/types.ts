@@ -133,3 +133,51 @@ export interface LatestJobsFile {
   updatedAt: string
   jobs: LatestJob[]
 }
+
+/**
+ * A signed-in user's own profile, stored in Firestore as the single
+ * document `users/{uid}/profile/main`. Every account has its own — a new
+ * user is asked to set theirs up (with their own resume) before the
+ * dashboard is of much use, and nobody can read anyone else's.
+ */
+export interface UserProfile {
+  fullName: string
+  phone: string
+  city: string
+  state: string
+  /** LinkedIn profile URL. */
+  linkedin: string
+  /** Free-text list of roles being targeted, e.g. "Frontend Engineer, React Developer". */
+  targetRoles: string
+  /** Years of experience, kept as typed (e.g. "5", "5+"). */
+  yearsExperience: string
+  /** Legally authorized to work in the country they are applying in. */
+  workAuthorized: boolean
+  /** Will need visa sponsorship now or in the future. */
+  needsSponsorship: boolean
+  /** File name of the uploaded resume PDF, or null when none was uploaded. */
+  resumeFileName: string | null
+  /** ISO timestamp of the last resume upload, or null. */
+  resumeUploadedAt: string | null
+  /** ISO timestamp of the last profile save. */
+  updatedAt: string
+}
+
+/** The editable profile fields, as collected by the profile setup form. */
+export type ProfileFormData = Omit<
+  UserProfile,
+  'resumeFileName' | 'resumeUploadedAt' | 'updatedAt'
+>
+
+/**
+ * A user's resume PDF, stored base64-encoded in Firestore at
+ * `users/{uid}/profile/resume`. Firestore documents are capped at 1 MiB,
+ * so uploads are limited to 700 KB (base64 inflates the size by ~4/3).
+ */
+export interface StoredResume {
+  fileName: string
+  /** Base64-encoded PDF bytes (no data-URL prefix). */
+  base64: string
+  /** ISO timestamp of the upload. */
+  uploadedAt: string
+}
