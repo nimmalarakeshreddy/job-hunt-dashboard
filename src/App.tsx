@@ -3,6 +3,7 @@ import type { User } from 'firebase/auth'
 import { AddApplicationForm } from './components/AddApplicationForm'
 import { ApplicationTable } from './components/ApplicationTable'
 import { ClaudeApplicationsSection } from './components/ClaudeApplicationsSection'
+import { LatestJobsSection } from './components/LatestJobsSection'
 import { LoginScreen } from './components/LoginScreen'
 import { QueueSection } from './components/QueueSection'
 import { StatCard } from './components/StatCard'
@@ -140,6 +141,8 @@ function Dashboard({ user }: { user: User }) {
             {error}
           </p>
         ) : null}
+
+        <LatestJobsSection />
 
         <section
           aria-label="Application stats"

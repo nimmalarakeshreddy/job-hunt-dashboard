@@ -104,3 +104,32 @@ export interface ClaudeApplicationsFile {
   updatedAt: string
   applications: ClaudeApplication[]
 }
+
+export type LatestJobStatus = 'Applied' | 'Available' | 'Needs attention'
+
+/**
+ * One fresh job posting as published in the public `muse-jobs.json` file at
+ * the site root. Read-only — Muse republishes this file from its daily
+ * fetch; jobs not yet applied to get an "Apply with Muse" button that opens
+ * a prefilled GitHub issue Muse picks up.
+ */
+export interface LatestJob {
+  company: string
+  role: string
+  location?: string
+  /** Pay as listed on the posting, e.g. "$80/hr". */
+  pay?: string
+  /** ISO date the job was posted. */
+  datePosted: string
+  status: LatestJobStatus
+  jobId?: string
+  /** Link to the job posting. */
+  link?: string
+}
+
+/** Shape of the `muse-jobs.json` file Muse republishes after each daily fetch. */
+export interface LatestJobsFile {
+  /** ISO date the file was last republished. */
+  updatedAt: string
+  jobs: LatestJob[]
+}
