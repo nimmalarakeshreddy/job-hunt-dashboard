@@ -30,6 +30,10 @@ devices.
 - **To Apply Queue** — save jobs you want to apply to, then copy them out
   as a plain-text list and paste them to Muse, which applies on your
   behalf. See the next section.
+- **Applied by Muse** — a read-only panel in the signed-in dashboard
+  listing the applications Muse submitted in its daily run, each with a
+  link to the exact tailored resume PDF that was sent. See
+  [Muse sync](#claude-sync).
 
 ## To Apply Queue
 
@@ -55,6 +59,42 @@ under the same security rules as applications, and it starts empty.
    has submitted it, or **Skipped** if you changed your mind. Items can
    also be marked **Blocked** (e.g. the portal needs something only you
    can do) or deleted.
+
+## Muse sync
+
+The **Applied by Muse** panel (in the signed-in dashboard, below your
+personal tracker) is read-only and public: it is not stored in Firestore
+and does not depend on any user account. On mount, the app fetches
+`muse-applications.json` from the site root:
+
+```json
+{
+  "updatedAt": "2026-12-02",
+  "applications": [
+    {
+      "company": "ML Technologies",
+      "role": "UI Developer",
+      "location": "Malvern, PA (Remote)",
+      "pay": "$81/hr",
+      "dateApplied": "2026-12-01",
+      "status": "Applied",
+      "jobId": "J56190",
+      "link": "https://…",
+      "resumeLabel": "Tailored — ML Technologies UI Developer",
+      "resumeUrl": "resumes/MLTechnologies_UI-Developer.pdf"
+    }
+  ]
+}
+```
+
+After each daily application run, Muse republishes
+`muse-applications.json` and the tailored resume PDFs under `resumes/`
+to the `gh-pages` branch, so the panel stays in step with the daily
+report in chat. Each row shows the resume label and — when `resumeUrl`
+is present — a **View PDF** link to the exact tailored resume that was
+submitted. `resumeUrl` may be `null`, and `link`, `jobId` and `pay` may
+be missing on some rows. If the JSON file is missing or unreadable, the
+panel simply doesn't render and the rest of the dashboard is unaffected.
 
 ## Why the "Resume used" column?
 
@@ -229,7 +269,8 @@ migration described above.
 ```
 src/
   App.tsx                    Auth gate + dashboard page (stats, form, filters, table)
-  types.ts                   Application type, status list, default resume label
+  types.ts                   Application + queue types, status lists,
+                             default resume label, Muse sync file types
   lib/
     firebase.ts              Firebase init from VITE_FIREBASE_* env vars
   context/
@@ -242,6 +283,8 @@ src/
                              localStorage migration
     useQueue.ts              Firestore subscription per user for the
                              To Apply Queue (users/{uid}/queue)
+    useClaudeApplications.ts Fetches the public muse-applications.json
+                             sync file from the site root
   components/
     LoginScreen.tsx          Sign-in / sign-up / Google + not-configured note
     StatCard.tsx             A single stat card
@@ -253,6 +296,9 @@ src/
                              button, add form and list
     AddQueueItemForm.tsx     Form to add a job to the queue
     QueueList.tsx            Queue table with status + mark applied/skip/delete
+    ClaudeApplicationsSection.tsx
+                             "Applied by Muse" read-only panel (synced
+                             applications + View PDF resume links)
 ```
 
 ## License

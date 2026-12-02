@@ -74,3 +74,33 @@ export const QUEUE_STATUSES: QueueStatus[] = [
   'Skipped',
   'Blocked',
 ]
+
+/**
+ * One application submitted by Muse in its daily run, as published in the
+ * public `muse-applications.json` file at the site root. Read-only — this
+ * data is not stored in Firestore and does not belong to any user account.
+ */
+export interface ClaudeApplication {
+  company: string
+  role: string
+  location?: string
+  /** Pay as listed on the posting, e.g. "$81/hr". */
+  pay?: string
+  /** ISO date the application was submitted. */
+  dateApplied: string
+  status: string
+  jobId?: string
+  /** Link to the job posting or the employer portal page. */
+  link?: string
+  /** Label of the tailored resume variant submitted, e.g. "Tailored — ML Technologies UI Developer". */
+  resumeLabel: string
+  /** Path to the resume PDF under the site root (e.g. "resumes/MLTechnologies_UI-Developer.pdf"), or null when no PDF is published. */
+  resumeUrl?: string | null
+}
+
+/** Shape of the `muse-applications.json` file Muse republishes after each daily run. */
+export interface ClaudeApplicationsFile {
+  /** ISO date the file was last republished. */
+  updatedAt: string
+  applications: ClaudeApplication[]
+}
