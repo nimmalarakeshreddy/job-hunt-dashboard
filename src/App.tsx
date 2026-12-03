@@ -5,6 +5,7 @@ import { ApplicationTable } from './components/ApplicationTable'
 import { ClaudeApplicationsSection } from './components/ClaudeApplicationsSection'
 import { ClaudeStatsStrip } from './components/ClaudeStatsStrip'
 import { LatestJobsSection } from './components/LatestJobsSection'
+import { LiveJobsSection } from './components/LiveJobsSection'
 import { LoginScreen } from './components/LoginScreen'
 import { ProfileSetup } from './components/ProfileSetup'
 import { QueueSection } from './components/QueueSection'
@@ -161,6 +162,12 @@ function Dashboard({ user }: { user: User }) {
 
         <LatestJobsSection
           isOwner={isOwner}
+          queueItems={queueItems}
+          onAddQueueItem={addQueueItem}
+        />
+
+        <LiveJobsSection
+          targetRoles={profile?.targetRoles ?? ''}
           queueItems={queueItems}
           onAddQueueItem={addQueueItem}
         />

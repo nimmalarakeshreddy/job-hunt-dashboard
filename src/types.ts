@@ -137,6 +137,26 @@ export interface LatestJobsFile {
 }
 
 /**
+ * One live remote job fetched in the browser from a public, key-less job
+ * board API (RemoteOK or Jobicy) and matched against the signed-in user's
+ * own profile target roles. Unlike LatestJob, this data is per-user: it is
+ * fetched on the fly, never published to the site, and never reflects
+ * Rakesh's applications — every account sees matches for its own roles.
+ */
+export interface LiveJob {
+  id: string
+  company: string
+  role: string
+  location?: string
+  /** Link to the job posting. */
+  url: string
+  source: 'RemoteOK' | 'Jobicy'
+  /** ISO date (YYYY-MM-DD) the job was posted, '' when the source gave none. */
+  datePosted: string
+  tags: string[]
+}
+
+/**
  * A signed-in user's own profile, stored in Firestore as the single
  * document `users/{uid}/profile/main`. Every account has its own — a new
  * user is asked to set theirs up (with their own resume) before the
