@@ -972,6 +972,66 @@
       "link": "https://www.linkedin.com/jobs/view/4495491710/",
       "resumeLabel": "Tailored - Synechron React.JS Developer (LinkedIn library)",
       "resumeUrl": "resumes/Inquesso_Frontend-Developer.pdf.b64"
+    },
+    {
+      "company": "Robotics Technologies LLC",
+      "role": "React Developer",
+      "location": "Indianapolis, IN",
+      "pay": "$73/hr",
+      "dateApplied": "2026-12-03",
+      "status": "Applied",
+      "jobId": "J57409",
+      "link": "https://roboticstechno.com/view_job?mode=apply&id=41009",
+      "resumeLabel": "Tailored - Robotics Technologies React Developer",
+      "resumeUrl": "resumes/RoboticsTechnologies_React-Developer-J57409.pdf.b64"
+    },
+    {
+      "company": "Robotics Technologies LLC",
+      "role": "Java AWS Full stack developer",
+      "location": "Atlanta, GA",
+      "pay": "$76/hr",
+      "dateApplied": "2026-12-03",
+      "status": "Applied",
+      "jobId": "J57423",
+      "link": "https://roboticstechno.com/view_job?mode=apply&id=41023",
+      "resumeLabel": "Tailored - Robotics Technologies Java AWS Full Stack Developer",
+      "resumeUrl": "resumes/RoboticsTechnologies_Java-AWS-FullStack-J57423.pdf.b64"
+    },
+    {
+      "company": "HeartCentrix Solutions",
+      "role": "JavaScript Developer",
+      "location": "Dallas, TX (Hybrid)",
+      "pay": "-",
+      "dateApplied": "2026-12-03",
+      "status": "Applied",
+      "jobId": "LinkedIn 4495457365",
+      "link": "https://www.linkedin.com/jobs/view/4495457365/",
+      "resumeLabel": "Saved LinkedIn profile resume",
+      "resumeUrl": "resumes/HeartCentrix_JavaScript-Developer.pdf.b64"
+    },
+    {
+      "company": "Reddit, Inc.",
+      "role": "Frontend Engineer, Ads Campaign Manager",
+      "location": "San Francisco, CA (Remote)",
+      "pay": "$164,200-$229,900",
+      "dateApplied": "2026-12-03",
+      "status": "Applied",
+      "jobId": "LinkedIn 4473549287",
+      "link": "https://www.linkedin.com/jobs/view/4473549287/",
+      "resumeLabel": "Resume text - corrected master resume",
+      "resumeUrl": "resumes/Reddit_Frontend-Engineer-Ads.pdf.b64"
+    },
+    {
+      "company": "TForce Logistics",
+      "role": "Software Engineer",
+      "location": "Dallas, TX (On-site)",
+      "pay": "-",
+      "dateApplied": "2026-12-03",
+      "status": "Applied",
+      "jobId": "LinkedIn 4496970630",
+      "link": "https://www.linkedin.com/jobs/view/4496970630/",
+      "resumeLabel": "Saved LinkedIn profile resume",
+      "resumeUrl": "resumes/TForce_Software-Engineer.pdf.b64"
     }
   ]
 }
