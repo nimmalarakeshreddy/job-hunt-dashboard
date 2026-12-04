@@ -219,7 +219,7 @@
     },
     {
       "company": "Machine Learning Technologies LLC",
-      "role": "Senior Java Full Stack Developer – React & AI",
+      "role": "Senior Java Full Stack Developer \u2013 React & AI",
       "location": "Warren, NJ",
       "pay": "$81/hr",
       "dateApplied": "2026-12-02",
@@ -413,7 +413,7 @@
       "company": "Modern Family Law (via TalentHop)",
       "role": "Senior Frontend React Engineer",
       "location": "Remote (US)",
-      "pay": "$130,000–$145,000/yr",
+      "pay": "$130,000\u2013$145,000/yr",
       "dateApplied": "2026-12-01",
       "status": "Blocked",
       "jobId": "Workable jLkMYM7A8UD4WB8kWqPV6e",
@@ -1236,6 +1236,78 @@
       "link": "https://govcio.com/jobs/mid-level-react-redux-frontend-developer-remote/",
       "resumeLabel": "Tailored - GovCIO Mid Level React/Redux Frontend Developer",
       "resumeUrl": null
+    },
+    {
+      "company": "Veilant",
+      "role": "Software Engineer, Front End",
+      "location": "Chantilly, VA (Remote)",
+      "pay": "$100K-$145K",
+      "dateApplied": "2026-12-04",
+      "status": "Applied",
+      "jobId": "-",
+      "link": "-",
+      "resumeLabel": "Corrected master - Veilant Software Engineer, Front End",
+      "resumeUrl": "resumes/Veilant_Software-Engineer-Front-End.pdf.b64"
+    },
+    {
+      "company": "VOLTO Consulting",
+      "role": "UI Developer",
+      "location": "Frederick, MD (On-site)",
+      "pay": "$100K-$125K",
+      "dateApplied": "2026-12-04",
+      "status": "Applied",
+      "jobId": "-",
+      "link": "-",
+      "resumeLabel": "Corrected master - VOLTO Consulting UI Developer",
+      "resumeUrl": "resumes/VOLTO-Consulting_UI-Developer.pdf.b64"
+    },
+    {
+      "company": "Outset",
+      "role": "Frontend Software Engineer",
+      "location": "San Francisco, CA (Hybrid)",
+      "pay": "$160K-$300K",
+      "dateApplied": "2026-12-04",
+      "status": "Applied",
+      "jobId": "-",
+      "link": "-",
+      "resumeLabel": "Corrected master - Outset Frontend Software Engineer",
+      "resumeUrl": "resumes/Outset_Frontend-Software-Engineer.pdf.b64"
+    },
+    {
+      "company": "Brex",
+      "role": "Software Engineer II, Frontend (Banking)",
+      "location": "Seattle, WA (Hybrid)",
+      "pay": "$152K-$190K",
+      "dateApplied": "2026-12-04",
+      "status": "Applied",
+      "jobId": "-",
+      "link": "-",
+      "resumeLabel": "Corrected master - Brex Software Engineer II, Frontend",
+      "resumeUrl": "resumes/Brex_Software-Engineer-II-Frontend.pdf.b64"
+    },
+    {
+      "company": "Craftbridge Digital",
+      "role": "Software Developer",
+      "location": "Austin, TX (Remote)",
+      "pay": "-",
+      "dateApplied": "2026-12-04",
+      "status": "Applied",
+      "jobId": "-",
+      "link": "https://craftbridge-digital.talentglade.com/apply/3de2530b4ed1497ca13bc1304c548a5b",
+      "resumeLabel": "Corrected master - Craftbridge Digital Software Developer",
+      "resumeUrl": "resumes/Craftbridge-Digital_Software-Developer.pdf.b64"
+    },
+    {
+      "company": "matcha.fm",
+      "role": "Design Frontend Engineer",
+      "location": "Remote (worldwide)",
+      "pay": "-",
+      "dateApplied": "2026-12-04",
+      "status": "Applied",
+      "jobId": "-",
+      "link": "https://matcha.fm/apply/frontend",
+      "resumeLabel": "Corrected master - matcha.fm Design Frontend Engineer",
+      "resumeUrl": "resumes/MatchaFM_Design-Frontend-Engineer.pdf.b64"
     }
   ]
 }
