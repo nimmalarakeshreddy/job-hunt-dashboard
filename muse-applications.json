@@ -1740,6 +1740,90 @@
    "link": "https://www.linkedin.com/jobs/view/4497358323/",
    "resumeLabel": "- (no resume built)",
    "resumeUrl": null
+  },
+  {
+   "company": "Georgia IT, Inc.",
+   "role": "React Developer",
+   "location": "United States (Remote)",
+   "pay": "-",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "LinkedIn 4490486441",
+   "link": "https://www.linkedin.com/jobs/view/4490486441/",
+   "resumeLabel": "Tailored - Georgia IT React Developer",
+   "resumeUrl": "resumes/GeorgiaIT_React-Developer.pdf.b64"
+  },
+  {
+   "company": "Robert Half",
+   "role": "Application Developer",
+   "location": "Irving, TX (Remote)",
+   "pay": "$115K-$150K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "LinkedIn 4496737882",
+   "link": "https://www.linkedin.com/jobs/view/4496737882/",
+   "resumeLabel": "Tailored - Robert Half Application Developer",
+   "resumeUrl": "resumes/RobertHalf_Application-Developer.pdf.b64"
+  },
+  {
+   "company": "Gravitate",
+   "role": "Full Stack Engineer",
+   "location": "Dallas, TX (Remote)",
+   "pay": "-",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "LinkedIn 4496145275",
+   "link": "https://www.linkedin.com/jobs/view/4496145275/",
+   "resumeLabel": "Tailored - Gravitate Full Stack Engineer",
+   "resumeUrl": "resumes/Gravitate_FullStack-Engineer.pdf.b64"
+  },
+  {
+   "company": "Roland DG",
+   "role": "Full Stack Software Developer",
+   "location": "Irvine, CA (Hybrid)",
+   "pay": "$115K-$136K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/partner/jobListing.htm?pos=103&ao=1136043&s=224&guid=000001a242af66288b789efccca23cb8&src=GD_JOB_AD&t=JA&vt=e&uido=B59B610CD46E9EE788B0E7900DF9297D&ea=1&cs=1_5aabe5d2&cb=1796415130349&jobListingId=1010342926807",
+   "resumeLabel": "Tailored - Roland DG Full Stack Software Developer",
+   "resumeUrl": "resumes/RolandDG_FullStack-Software-Developer.pdf.b64"
+  },
+  {
+   "company": "The Peat Company",
+   "role": "Frontend Developer",
+   "location": "El Paso, TX (On-site)",
+   "pay": "$110K-$115K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "Indeed",
+   "link": "https://www.indeed.com/jobs?q=Frontend+Developer&l=El+Paso%2C+TX&fromage=1",
+   "resumeLabel": "Tailored - Peat Company Frontend Developer",
+   "resumeUrl": "resumes/PeatCompany_Frontend-Developer.pdf.b64"
+  },
+  {
+   "company": "VC Lab",
+   "role": "Front End Engineer",
+   "location": "Remote",
+   "pay": "$120K-$150K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Blocked",
+   "jobId": "Glassdoor",
+   "link": "https://jobs.lever.co/decilegroup/7d7b7ea2-765a-4604-85f0-8d7df7da1b74/apply",
+   "resumeLabel": "Tailored - VC Lab Front End Engineer",
+   "resumeUrl": "resumes/VCLab_FrontEnd-Engineer.pdf.b64"
+  },
+  {
+   "company": "SiteCare",
+   "role": "WordPress Developer",
+   "location": "Remote",
+   "pay": "-",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/Job/remote-wordpress-developer-jobs-SRCH_IN1_KO7,26.htm",
+   "resumeLabel": "Tailored - SiteCare WordPress Developer",
+   "resumeUrl": "resumes/SiteCare_WordPress-Developer.pdf.b64"
   }
  ]
 }

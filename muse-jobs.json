@@ -910,6 +910,76 @@
    "jobId": "LinkedIn 4497358323",
    "link": "https://www.linkedin.com/jobs/view/4497358323/",
    "status": "Needs attention"
+  },
+  {
+   "company": "Georgia IT, Inc.",
+   "role": "React Developer",
+   "location": "United States (Remote)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4490486441",
+   "link": "https://www.linkedin.com/jobs/view/4490486441/",
+   "status": "Applied"
+  },
+  {
+   "company": "Robert Half",
+   "role": "Application Developer",
+   "location": "Irving, TX (Remote)",
+   "pay": "$115K-$150K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4496737882",
+   "link": "https://www.linkedin.com/jobs/view/4496737882/",
+   "status": "Applied"
+  },
+  {
+   "company": "Gravitate",
+   "role": "Full Stack Engineer",
+   "location": "Dallas, TX (Remote)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4496145275",
+   "link": "https://www.linkedin.com/jobs/view/4496145275/",
+   "status": "Applied"
+  },
+  {
+   "company": "Roland DG",
+   "role": "Full Stack Software Developer",
+   "location": "Irvine, CA (Hybrid)",
+   "pay": "$115K-$136K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/partner/jobListing.htm?pos=103&ao=1136043&s=224&guid=000001a242af66288b789efccca23cb8&src=GD_JOB_AD&t=JA&vt=e&uido=B59B610CD46E9EE788B0E7900DF9297D&ea=1&cs=1_5aabe5d2&cb=1796415130349&jobListingId=1010342926807",
+   "status": "Applied"
+  },
+  {
+   "company": "The Peat Company",
+   "role": "Frontend Developer",
+   "location": "El Paso, TX (On-site)",
+   "pay": "$110K-$115K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "Indeed",
+   "link": "https://www.indeed.com/jobs?q=Frontend+Developer&l=El+Paso%2C+TX&fromage=1",
+   "status": "Applied"
+  },
+  {
+   "company": "VC Lab",
+   "role": "Front End Engineer",
+   "location": "Remote",
+   "pay": "$120K-$150K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "Glassdoor",
+   "link": "https://jobs.lever.co/decilegroup/7d7b7ea2-765a-4604-85f0-8d7df7da1b74/apply",
+   "status": "Needs attention"
+  },
+  {
+   "company": "SiteCare",
+   "role": "WordPress Developer",
+   "location": "Remote",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/Job/remote-wordpress-developer-jobs-SRCH_IN1_KO7,26.htm",
+   "status": "Applied"
   }
  ]
 }
