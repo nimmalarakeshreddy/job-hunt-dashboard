@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "jobs": [
     {
       "company": "Machine Learning Technologies LLC",
@@ -330,6 +330,166 @@
       "jobId": "LinkedIn 4496970630",
       "link": "https://www.linkedin.com/jobs/view/4496970630/",
       "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Senior Full Stack Developer",
+      "location": "Jersey City, NJ",
+      "pay": "$75/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57504",
+      "link": "https://machinele.com/view_job?mode=apply&id=41104",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Java Full stack Developer",
+      "location": "Dallas, TX",
+      "pay": "$78/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57493",
+      "link": "https://machinele.com/view_job?mode=apply&id=41093",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Java Full Stack Developer",
+      "location": "Addison, TX",
+      "pay": "$76/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57463",
+      "link": "https://machinele.com/view_job?mode=apply&id=41063",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "React Developer with AI Knowledge",
+      "location": "Chicago, IL",
+      "pay": "$68/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57460",
+      "link": "https://machinele.com/view_job?mode=apply&id=41060",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Java Full Stack developer",
+      "location": "New York, NY",
+      "pay": "$73/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57403",
+      "link": "https://machinele.com/view_job?mode=apply&id=41003",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Java Fullstack Developer",
+      "location": "McLean, VA",
+      "pay": "$74/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57392",
+      "link": "https://machinele.com/view_job?mode=apply&id=40992",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Full Stack Python Engineer",
+      "location": "Plano, TX",
+      "pay": "$74/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57383",
+      "link": "https://machinele.com/view_job?mode=apply&id=40983",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Java Full Stack Developer",
+      "location": "Atlanta, GA",
+      "pay": "$89/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57380",
+      "link": "https://machinele.com/view_job?mode=apply&id=40980",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Full stack Java",
+      "location": "Columbia, SC",
+      "pay": "$73/hr",
+      "datePosted": "2026-12-03",
+      "jobId": "J57284",
+      "link": "https://machinele.com/view_job?mode=apply&id=40884",
+      "status": "Applied"
+    },
+    {
+      "company": "Machine Learning Technologies LLC",
+      "role": "Node.js Developer with AWS",
+      "location": "Minneapolis, MN",
+      "pay": "$73/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "J57469",
+      "link": "https://machinele.com/view_job?mode=apply&id=41069",
+      "status": "Applied"
+    },
+    {
+      "company": "Kforce Inc",
+      "role": "FS FE Heavy Angular 18 Java Rest API",
+      "location": "Roanoke, TX (Hybrid)",
+      "pay": "$64-$74/hr",
+      "datePosted": "2026-12-04",
+      "jobId": "LinkedIn 4498268730",
+      "link": "https://www.linkedin.com/jobs/view/4498268730/",
+      "status": "Applied"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Senior Full-Stack Engineer",
+      "location": "United States (Remote)",
+      "pay": "$160K-$200K/yr",
+      "datePosted": "2026-12-04",
+      "jobId": "LinkedIn 4497511020",
+      "link": "https://www.linkedin.com/jobs/view/4497511020/",
+      "status": "Applied"
+    },
+    {
+      "company": "Alex's Lemonade Stand Foundation (Childhood Cancer Data Lab)",
+      "role": "Frontend Engineer",
+      "location": "Remote (Philadelphia HQ)",
+      "pay": "-",
+      "datePosted": "2026-12-04",
+      "jobId": "-",
+      "link": "https://www.ccdatalab.org/open-position-frontend-engineer",
+      "status": "Applied"
+    },
+    {
+      "company": "Vinsys Information Technology Inc",
+      "role": "Mid-Level Frontend Application Engineer - React & TypeScript",
+      "location": "United States (Remote)",
+      "pay": "-",
+      "datePosted": "2026-12-04",
+      "jobId": "LinkedIn 4498510946",
+      "link": "https://www.linkedin.com/jobs/view/4498510946/",
+      "status": "Needs attention"
+    },
+    {
+      "company": "Wells & Kimich",
+      "role": "WordPress Developer",
+      "location": "Remote, US",
+      "pay": "$80K-$90K/yr",
+      "datePosted": "2026-12-01",
+      "jobId": "-",
+      "link": "https://jobs.tryclub.com/projects/163198/wordpress-developer",
+      "status": "Needs attention"
+    },
+    {
+      "company": "UL Research Institutes",
+      "role": "Full Stack Developer, Materials Discovery Research Institute",
+      "location": "Skokie, IL",
+      "pay": "$81,456-$112,002/yr",
+      "datePosted": "2026-12-02",
+      "jobId": "JR1622",
+      "link": "https://diversityjobs.com/career/18801645/Full-Stack-Developer-Materials-Discovery-Research-Institute-Illinois-Skokie",
+      "status": "Needs attention"
     }
   ]
 }
