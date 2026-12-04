@@ -1824,6 +1824,114 @@
    "link": "https://www.glassdoor.com/Job/remote-wordpress-developer-jobs-SRCH_IN1_KO7,26.htm",
    "resumeLabel": "Tailored - SiteCare WordPress Developer",
    "resumeUrl": "resumes/SiteCare_WordPress-Developer.pdf.b64"
+  },
+  {
+   "company": "EBRIX DIGI PROPERTY",
+   "role": "Software Engineer",
+   "location": "Remote (Los Angeles listed)",
+   "pay": "$114K-$139K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/partner/jobListing.htm?pos=104&ao=1136043&s=224&guid=000001a242e652b4b628ff5e98df4663&src=GD_JOB_AD&t=JA&vt=e&uido=B59B610CD46E9EE788B0E7900DF9297D&ea=1&cs=1_13628d41&cb=1796418724741&jobListingId=1010338361001&jrtk=5-yul1-0-1k91ecol9gef980b-584c6369f872beff--vn2rjwOzHjH3C943hfrqfTWuld5XPMnBwYa_iGDLyYlCVNGPsmLWq5TWJGBaW7vOveODxcpozcoTGveJJjw-Tft9I1cKrBzJMsK1qB21IS6ZhHSZLkL7CgcnwLq6RiebHCA1UQW6Ypp475OBuIAtV9F4JqJ75VwiSZE4my2viAlUJLjwb9_6hv5wBg0fjCjfr6svlmkb_CDNLylU8TWPmw%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertZero&utm_content=jazero-jobpos4-age6d-1010338361001&ja=441296179",
+   "resumeLabel": "Tailored - EBRIX Software Engineer",
+   "resumeUrl": "resumes/EBRIX_Software-Engineer.pdf.b64"
+  },
+  {
+   "company": "Mercola",
+   "role": "Full Stack Developer",
+   "location": "Remote",
+   "pay": "$120K-$155K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Blocked",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/partner/jobListing.htm?pos=105&ao=1136043&s=224&guid=000001a242e652b4b628ff5e98df4663&src=GD_JOB_AD&t=JA&vt=e&uido=B59B610CD46E9EE788B0E7900DF9297D&ea=1&cs=1_c5efa492&cb=1796418724741&jobListingId=1010342951084&jrtk=5-yul1-0-1k91ecol9gef980b-34df13b7f53912ff--vn2rjwOzHjH3C943hfrqfTWuld5XPMnBwYa_iGDLyYkefjaEyFPyqZZfTPurVbBf0BTJB3dU13IokiUSUzrorOuFbBwDHLGT3yuT4_CPT01v6SWjLxrEnHrmTVETg7k-s_Yc8oKrhvk6ZZKAg3ofiieNnO05_cVC45TYFzVtMPkgZ2-ScwoMD0zpiwLDgYBu8JeUTTboL4wlCF3_gf5vqw%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertZero&utm_content=jazero-jobpos5-age2d-1010342951084&ja=441296179",
+   "resumeLabel": "Tailored - Mercola Full Stack Developer",
+   "resumeUrl": "resumes/Mercola_FullStack-Developer.pdf.b64"
+  },
+  {
+   "company": "VS Techsystems",
+   "role": "Full Stack Java Developer",
+   "location": "Remote",
+   "pay": "$124K-$157K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/partner/jobListing.htm?pos=106&ao=1136043&s=224&guid=000001a242e652b4b628ff5e98df4663&src=GD_JOB_AD&t=JA&vt=e&uido=B59B610CD46E9EE788B0E7900DF9297D&ea=1&cs=1_2b5e7a92&cb=1796418724741&jobListingId=1010342889857&jrtk=5-yul1-0-1k91ecol9gef980b-68d0dea4145883ee--vn2rjwOzHjH3C943hfrqfTWuld5XPMnBwYa_iGDLyYkocuLtcBH4fg8v_J7nEk4h50fHrVvk0lsAaTsjvH3C8jx6VJ8WHpS8e3glulJzhUtlSTO_j3IbHJKhoXH7A5xeaJNp3t-Q-arp2XwVp9PVyYgVAXs_I1p7bMp9FEEBAgHC8XyCV9Qq4S40aOpP5hhAHhKYvuEavaODMotZbIcMJQ%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertZero&utm_content=jazero-jobpos6-age2d-1010342889857&ja=441296179",
+   "resumeLabel": "Tailored - VS Techsystems Full Stack Java Developer",
+   "resumeUrl": "resumes/VSTechsystems_FullStack-Java-Developer.pdf.b64"
+  },
+  {
+   "company": "Summit Marketing & Promotions",
+   "role": "WordPress / WooCommerce Full Stack Developer",
+   "location": "Fort Lauderdale, FL (On-site)",
+   "pay": "$85K-$95K/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "Indeed",
+   "link": "https://www.indeed.com/jobs?q=WordPress+Developer&l=Fort+Lauderdale%2C+FL&fromage=1",
+   "resumeLabel": "Tailored - Summit Marketing WordPress/WooCommerce Full Stack Developer",
+   "resumeUrl": "resumes/SummitMarketing_WordPress-WooCommerce-FullStack-Developer.pdf.b64"
+  },
+  {
+   "company": "Disney Entertainment & Sports LLC",
+   "role": "Software Engineer II",
+   "location": "Glendale, CA (Hybrid)",
+   "pay": "$119,200-$167,400/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "TWNTWDUS10164777EXTERNALENGLOBAL",
+   "link": "https://join.disneycareers.com/global/en/job/TWNTWDUS10164777EXTERNALENGLOBAL/Software-Engineer-II",
+   "resumeLabel": "Tailored - Disney Software Engineer II",
+   "resumeUrl": "resumes/Disney_Software-Engineer-II.pdf.b64"
+  },
+  {
+   "company": "Astrana Health",
+   "role": "Software Engineer III",
+   "location": "Remote (Alhambra, CA)",
+   "pay": "-",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "ZipRecruiter",
+   "link": "https://www.ziprecruiter.com/jobs/search?q=Software+Engineer+III&l=Remote",
+   "resumeLabel": "Tailored - Astrana Health Software Engineer III",
+   "resumeUrl": "resumes/AstranaHealth_Software-Engineer-III.pdf.b64"
+  },
+  {
+   "company": "Programming.com",
+   "role": "Front-End Engineer - React / TypeScript",
+   "location": "San Jose, CA (On-site)",
+   "pay": "-",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "4498817124",
+   "link": "https://www.linkedin.com/jobs/view/4498817124/",
+   "resumeLabel": "Tailored - Programming.com Front-End Engineer - React/TypeScript",
+   "resumeUrl": "resumes/Programming_Front-End-Engineer-React-TypeScript.pdf.b64"
+  },
+  {
+   "company": "PRISMATIK DENTALCRAFT, INC.",
+   "role": "Software Engineer II",
+   "location": "Irvine, CA (On-site)",
+   "pay": "$105,000-$140,000/yr",
+   "dateApplied": "2026-12-04",
+   "status": "Applied",
+   "jobId": "4497573464",
+   "link": "https://www.linkedin.com/jobs/view/4497573464/",
+   "resumeLabel": "Tailored - PRISMATIK Software Engineer II",
+   "resumeUrl": "resumes/PRISMATIK_Software-Engineer-II.pdf.b64"
+  },
+  {
+   "company": "United Contractor Services, LLC",
+   "role": "Software Developer - Full Stack (Internal Applications)",
+   "location": "Kennesaw, GA (On-site)",
+   "pay": "-",
+   "dateApplied": "2026-12-04",
+   "status": "Blocked",
+   "jobId": "4498800428",
+   "link": "https://www.linkedin.com/jobs/view/4498800428/",
+   "resumeLabel": "Tailored - United Contractor Services Software Developer - Full Stack",
+   "resumeUrl": "resumes/UnitedContractorServices_Software-Developer-FullStack.pdf.b64"
   }
  ]
 }
