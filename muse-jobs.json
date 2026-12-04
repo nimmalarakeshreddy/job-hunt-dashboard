@@ -729,7 +729,7 @@
    "datePosted": "2026-12-03",
    "jobId": "LinkedIn 4497552074",
    "link": "https://www.linkedin.com/jobs/view/4497552074/",
-   "status": "Needs attention"
+   "status": "Applied"
   },
   {
    "company": "Regent University",
@@ -769,6 +769,146 @@
    "datePosted": "2026-12-03",
    "jobId": "LinkedIn 4495705572",
    "link": "https://www.linkedin.com/jobs/view/4495705572/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Geopaq Logic",
+   "role": "WordPress Developer",
+   "location": "Irvine, CA (On-site)",
+   "pay": "$62K-$107K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/Job/irvine-wordpress-developer-jobs-SRCH_IL.0,6_IC1146798_KO7,26.htm",
+   "status": "Applied"
+  },
+  {
+   "company": "Good Health Saunas",
+   "role": "Front-End Web Developer",
+   "location": "Waukesha, WI (On-site)",
+   "pay": "$65K-$85K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "Indeed jk=c53241b02e3480e5",
+   "link": "https://www.indeed.com/viewjob?jk=c53241b02e3480e5",
+   "status": "Applied"
+  },
+  {
+   "company": "SuretyBonds.com",
+   "role": "Full Stack Developer",
+   "location": "Hybrid, Missouri",
+   "pay": "$75K-$110K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4497550688",
+   "link": "https://www.linkedin.com/jobs/view/4497550688/",
+   "status": "Applied"
+  },
+  {
+   "company": "AMH",
+   "role": "Software Engineer II",
+   "location": "Draper, UT (On-site)",
+   "pay": "$88K-$114K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498250135",
+   "link": "https://www.linkedin.com/jobs/view/4498250135/",
+   "status": "Applied"
+  },
+  {
+   "company": "Signature IT World Inc",
+   "role": "React.JS Developer",
+   "location": "MA (Hybrid)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4495729983",
+   "link": "https://www.linkedin.com/jobs/view/4495729983/",
+   "status": "Applied"
+  },
+  {
+   "company": "Raas Infotek",
+   "role": "React Developer",
+   "location": "Irving, TX (On-site contract)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498801391",
+   "link": "https://www.linkedin.com/jobs/view/4498801391/",
+   "status": "Applied"
+  },
+  {
+   "company": "Quo",
+   "role": "Frontend Engineer",
+   "location": "Remote",
+   "pay": "$153K-$180K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498579342",
+   "link": "https://www.linkedin.com/jobs/view/4498579342/",
+   "status": "Applied"
+  },
+  {
+   "company": "Evlo AI",
+   "role": "Frontend Engineer",
+   "location": "Dallas, TX (Remote)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4497334193",
+   "link": "https://www.linkedin.com/jobs/view/4497334193/",
+   "status": "Applied"
+  },
+  {
+   "company": "Insperity",
+   "role": "Software Engineer",
+   "location": "Texas (Remote)",
+   "pay": "$78,100-$88,950/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "Indeed jk=60084040c59459b1",
+   "link": "https://www.indeed.com/viewjob?jk=60084040c59459b1",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Taskade",
+   "role": "Front-end Engineer",
+   "location": "Remote",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498580992",
+   "link": "https://www.linkedin.com/jobs/view/4498580992/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "TalnFlo",
+   "role": "Software Engineer",
+   "location": "Remote",
+   "pay": "$190K-$230K/yr",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498591601",
+   "link": "https://www.linkedin.com/jobs/view/4498591601/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "NetSfere",
+   "role": "Software Engineer - Front End",
+   "location": "Chicago, IL (On-site)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498576712",
+   "link": "https://www.linkedin.com/jobs/view/4498576712/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Torentify",
+   "role": "Full Stack Software Engineer",
+   "location": "Remote",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4498546195",
+   "link": "https://www.linkedin.com/jobs/view/4498546195/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Focus on the Family",
+   "role": "Web Experience Engineer 3",
+   "location": "Colorado Springs, CO (On-site)",
+   "pay": "-",
+   "datePosted": "2026-12-04",
+   "jobId": "LinkedIn 4497358323",
+   "link": "https://www.linkedin.com/jobs/view/4497358323/",
    "status": "Needs attention"
   }
  ]
