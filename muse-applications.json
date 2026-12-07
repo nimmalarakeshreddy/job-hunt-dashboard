@@ -1447,7 +1447,7 @@
    "location": "United States (Remote)",
    "pay": "$114K-$158K/yr",
    "dateApplied": "2026-12-04",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "LinkedIn 4498567687",
    "link": "https://www.linkedin.com/jobs/view/4498567687/",
    "resumeLabel": "Tailored - Super.com Intermediate Full Stack Software Engineer",
@@ -2052,6 +2052,18 @@
    "link": "https://www.linkedin.com/jobs/view/4498256333/",
    "resumeLabel": "Tailored - America's Test Kitchen Software Engineer",
    "resumeUrl": "resumes/AmericasTestKitchen_Software-Engineer.pdf.b64"
+  },
+  {
+   "company": "Jack",
+   "role": "Frontend Developer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$200K-$240K/yr",
+   "dateApplied": "2026-12-07",
+   "status": "Applied",
+   "jobId": "LinkedIn 4496263599",
+   "link": "https://www.linkedin.com/jobs/view/4496263599/",
+   "resumeLabel": "Corrected master - Jack Frontend Developer",
+   "resumeUrl": "resumes/Jack_Frontend-Developer.pdf.b64"
   }
  ]
 }

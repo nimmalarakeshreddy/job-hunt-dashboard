@@ -1170,6 +1170,16 @@
    "jobId": "LinkedIn 4498256333",
    "link": "https://www.linkedin.com/jobs/view/4498256333/",
    "status": "Applied"
+  },
+  {
+   "company": "Jack",
+   "role": "Frontend Developer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$200K-$240K/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4496263599",
+   "link": "https://www.linkedin.com/jobs/view/4496263599/",
+   "status": "Applied"
   }
  ]
 }
