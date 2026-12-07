@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04",
+ "updatedAt": "2026-12-07",
  "jobs": [
   {
    "company": "Machine Learning Technologies LLC",
@@ -189,7 +189,7 @@
    "datePosted": "2026-12-03",
    "jobId": "LinkedIn 4495415255",
    "link": "https://www.linkedin.com/jobs/view/4495415255/",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Coltech",
@@ -499,7 +499,7 @@
    "datePosted": "2026-12-04",
    "jobId": "-",
    "link": "-",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "VOLTO Consulting",
@@ -1069,6 +1069,96 @@
    "datePosted": "2026-12-04",
    "jobId": "4498800428",
    "link": "https://www.linkedin.com/jobs/view/4498800428/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Jobot",
+   "role": "Product Engineer, Frontend",
+   "location": "San Francisco, CA (Hybrid)",
+   "pay": "$160K-$220K/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4495712642",
+   "link": "https://www.linkedin.com/jobs/view/4495712642/",
+   "status": "Applied"
+  },
+  {
+   "company": "Perry Homes",
+   "role": "UI/UX Developer",
+   "location": "Houston, TX (Remote)",
+   "pay": "-",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4483157190",
+   "link": "https://www.linkedin.com/jobs/view/4483157190/",
+   "status": "Applied"
+  },
+  {
+   "company": "SCA Pharmaceuticals, LLC",
+   "role": "Full Stack Developer",
+   "location": "Remote",
+   "pay": "$80,000-$100,000/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "Paylocity 4615819",
+   "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615819?source=ZipRecruiter_Feed",
+   "status": "Applied"
+  },
+  {
+   "company": "CoverForce",
+   "role": "Software Engineer - Frontend",
+   "location": "Remote",
+   "pay": "-",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4496446059",
+   "link": "https://www.linkedin.com/jobs/view/4496446059/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "QED Investors",
+   "role": "Software Engineer, Atlas (Frontend)",
+   "location": "Remote",
+   "pay": "-",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4496421098",
+   "link": "https://www.linkedin.com/jobs/view/4496421098/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "SCRAM Systems",
+   "role": "Software Engineer II (Full Stack)",
+   "location": "Denver, CO",
+   "pay": "$80,000-$120,000/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "Glassdoor",
+   "link": "https://www.glassdoor.com/Job/react-developer-jobs-SRCH_KO0,15.htm?fromAge=3",
+   "status": "Needs attention"
+  },
+  {
+   "company": "ERISA Recovery",
+   "role": "Software Engineer, Claims Platform",
+   "location": "Plano, TX",
+   "pay": "$80,000-$100,000/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "Indeed 59a5d22cd1718bbd",
+   "link": "https://www.indeed.com/viewjob?jk=59a5d22cd1718bbd",
+   "status": "Needs attention"
+  },
+  {
+   "company": "World Vision USA",
+   "role": "Full-Stack Engineer III",
+   "location": "Remote",
+   "pay": "$90,187.62-$145,905.62/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "WayUp 852304018705781",
+   "link": "https://www.wayup.com/i-j-World-Vision-USA-852304018705781/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "World Vision USA",
+   "role": "Software Development Engineer (Support Team, Marketing Division)",
+   "location": "Remote",
+   "pay": "$90,187.62-$145,905.62/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "WayUp 700495305898301",
+   "link": "https://www.wayup.com/i-j-World-Vision-USA-700495305898301/",
    "status": "Needs attention"
   }
  ]
