@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-08",
  "jobs": [
   {
    "company": "Machine Learning Technologies LLC",
@@ -659,7 +659,7 @@
    "datePosted": "2026-12-03",
    "jobId": "LinkedIn 4497552359",
    "link": "https://www.linkedin.com/jobs/view/4497552359/",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Super.com",
@@ -689,7 +689,7 @@
    "datePosted": "2026-12-04",
    "jobId": "LinkedIn 4498585572",
    "link": "https://www.linkedin.com/jobs/view/4498585572/",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Magpie Health Analytics",
@@ -839,7 +839,7 @@
    "datePosted": "2026-12-04",
    "jobId": "LinkedIn 4498579342",
    "link": "https://www.linkedin.com/jobs/view/4498579342/",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Evlo AI",
@@ -939,7 +939,7 @@
    "datePosted": "2026-12-04",
    "jobId": "LinkedIn 4496145275",
    "link": "https://www.linkedin.com/jobs/view/4496145275/",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Roland DG",
@@ -1019,7 +1019,7 @@
    "datePosted": "2026-12-04",
    "jobId": "Indeed",
    "link": "https://www.indeed.com/jobs?q=WordPress+Developer&l=Fort+Lauderdale%2C+FL&fromage=1",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Disney Entertainment & Sports LLC",
@@ -1039,7 +1039,7 @@
    "datePosted": "2026-12-04",
    "jobId": "ZipRecruiter",
    "link": "https://www.ziprecruiter.com/jobs/search?q=Software+Engineer+III&l=Remote",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Programming.com",
@@ -1180,6 +1180,356 @@
    "jobId": "LinkedIn 4496263599",
    "link": "https://www.linkedin.com/jobs/view/4496263599/",
    "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Full stack Java",
+   "location": "Nashua, NH",
+   "pay": "$73/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57691",
+   "link": "https://machinele.com/view_job?mode=apply&id=41291",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UI/UX Developer",
+   "location": "Alexandria, VA",
+   "pay": "$76/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57688",
+   "link": "https://machinele.com/view_job?mode=apply&id=41288",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UI/UX Designer",
+   "location": "Los Angeles, CA",
+   "pay": "$62/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57681",
+   "link": "https://machinele.com/view_job?mode=apply&id=41281",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior React.js Developer",
+   "location": "Phoenix, AZ",
+   "pay": "$68/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57673",
+   "link": "https://machinele.com/view_job?mode=apply&id=41273",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior Java Full Stack Developer",
+   "location": "Dallas, TX",
+   "pay": "$75/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57671",
+   "link": "https://machinele.com/view_job?mode=apply&id=41271",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Java Fullstack Developer",
+   "location": "McLean, VA",
+   "pay": "$74/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57638",
+   "link": "https://machinele.com/view_job?mode=apply&id=41238",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UX Designer",
+   "location": "Dallas, TX (Remote)",
+   "pay": "$85/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57636",
+   "link": "https://machinele.com/view_job?mode=apply&id=41236",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior Full Stack Developer",
+   "location": "Jersey City, NJ",
+   "pay": "$75/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57634",
+   "link": "https://machinele.com/view_job?mode=apply&id=41234",
+   "status": "Applied"
+  },
+  {
+   "company": "Air Apps",
+   "role": "Frontend Web Developer",
+   "location": "Remote",
+   "pay": "Not stated",
+   "datePosted": "2026-12-08",
+   "jobId": "Ashby (no job URL recorded)",
+   "link": null,
+   "status": "Applied"
+  },
+  {
+   "company": "Software Guidance & Assistance (SGA)",
+   "role": "Frontend Developer",
+   "location": "New York, NY (Hybrid)",
+   "pay": "$60-$64.42/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "26-02800",
+   "link": "https://www.sgainc.com/job-search/26-02800",
+   "status": "Applied"
+  },
+  {
+   "company": "Quantum Technologies LLC",
+   "role": "React Full Stack Developer",
+   "location": "Remote",
+   "pay": "$86/hr",
+   "datePosted": "2026-12-07",
+   "jobId": "Dice 91099737",
+   "link": null,
+   "status": "Applied"
+  },
+  {
+   "company": "Jobgether",
+   "role": "Software Engineer II - Frontend",
+   "location": "Remote",
+   "pay": "$115,000-$150,000/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4498693020",
+   "link": "https://www.linkedin.com/jobs/view/4498693020/",
+   "status": "Applied"
+  },
+  {
+   "company": "Confidential (Stamford)",
+   "role": "User Interface Engineer",
+   "location": "Stamford, CT (Hybrid)",
+   "pay": "$170,000-$220,000/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4489821482",
+   "link": "https://www.linkedin.com/jobs/view/4489821482/",
+   "status": "Applied"
+  },
+  {
+   "company": "Averity",
+   "role": "Full Stack Engineer",
+   "location": "Ridgefield Park, NJ (Hybrid)",
+   "pay": "$160,000-$180,000/yr + Bonus",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4496809600",
+   "link": "https://www.linkedin.com/jobs/view/4496809600/",
+   "status": "Applied"
+  },
+  {
+   "company": "Galent",
+   "role": "Full Stack Engineer",
+   "location": "Dallas, TX (On-site)",
+   "pay": "$115,000-$150,000/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4475258412",
+   "link": "https://www.linkedin.com/jobs/view/4475258412/",
+   "status": "Applied"
+  },
+  {
+   "company": "Peritus Inc",
+   "role": "Front-end web developer",
+   "location": "Remote, US",
+   "pay": "Not verified (ZipRecruiter estimate $106K-$123K/yr)",
+   "datePosted": "2026-12-07",
+   "jobId": "ZipRecruiter",
+   "link": "https://www.ziprecruiter.com/Jobs/Remote-Angular-Frontend-Developer",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Photon",
+   "role": "Front End Engineer",
+   "location": "Sunnyvale, CA",
+   "pay": "Depends on Experience",
+   "datePosted": "2026-12-06",
+   "jobId": "Dice 10462843",
+   "link": "https://www.dice.com/job-detail/1f886a1c-7a12-4256-99f6-9b677c7a412f",
+   "status": "Needs attention"
+  },
+  {
+   "company": "(unnamed staffing firm)",
+   "role": "Front End Developer (React)",
+   "location": "Sunnyvale, CA",
+   "pay": "$80/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "Dice (no detail URL)",
+   "link": null,
+   "status": "Needs attention"
+  },
+  {
+   "company": "True Talent Solutions Partners",
+   "role": "Frontend Engineer",
+   "location": "New York, NY (On-site)",
+   "pay": "$185,000-$300,000/yr",
+   "datePosted": "2026-11-05",
+   "jobId": "Ashby f0f033df-98cb-49ea-9f65-fef071b554ed",
+   "link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/f0f033df-98cb-49ea-9f65-fef071b554ed",
+   "status": "Available"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Full stack Java",
+   "location": "Nashua, NH",
+   "pay": "$73/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57691",
+   "link": "https://machinele.com/view_job?mode=apply&id=41291",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UI/UX Developer",
+   "location": "Alexandria, VA",
+   "pay": "$76/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57688",
+   "link": "https://machinele.com/view_job?mode=apply&id=41288",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UI/UX Designer",
+   "location": "Los Angeles, CA",
+   "pay": "$62/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57681",
+   "link": "https://machinele.com/view_job?mode=apply&id=41281",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior React.js Developer",
+   "location": "Phoenix, AZ",
+   "pay": "$68/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57673",
+   "link": "https://machinele.com/view_job?mode=apply&id=41273",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior Java Full Stack Developer",
+   "location": "Dallas, TX",
+   "pay": "$75/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57671",
+   "link": "https://machinele.com/view_job?mode=apply&id=41271",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Java Fullstack Developer",
+   "location": "Mclean, VA",
+   "pay": "$74/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57638",
+   "link": "https://machinele.com/view_job?mode=apply&id=41238",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UX Designer",
+   "location": "Dallas, TX (Remote)",
+   "pay": "$85/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57636",
+   "link": "https://machinele.com/view_job?mode=apply&id=41236",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior Full Stack Developer",
+   "location": "Jersey City, NJ",
+   "pay": "$75/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57634",
+   "link": "https://machinele.com/view_job?mode=apply&id=41234",
+   "status": "Applied"
+  },
+  {
+   "company": "Air Apps",
+   "role": "Frontend Web Developer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$99K-$170K/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4476052226",
+   "link": "https://www.linkedin.com/jobs/view/4476052226/",
+   "status": "Applied"
+  },
+  {
+   "company": "EPC Power Corp.",
+   "role": "Front End/UI Software Engineer",
+   "location": "United States (Remote)",
+   "pay": "$140K-$160K/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4499448667",
+   "link": "https://www.linkedin.com/jobs/view/4499448667/",
+   "status": "Applied"
+  },
+  {
+   "company": "Heartflow",
+   "role": "Software Engineer - Frontend",
+   "location": "San Francisco, CA (Hybrid)",
+   "pay": "$130K-$175K/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4489792234",
+   "link": "https://www.linkedin.com/jobs/view/4489792234/",
+   "status": "Applied"
+  },
+  {
+   "company": "Vestwell",
+   "role": "Software Engineer",
+   "location": "Scottsdale, AZ (Hybrid)",
+   "pay": "$135K-$150K/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4493454862",
+   "link": "https://www.linkedin.com/jobs/view/4493454862/",
+   "status": "Applied"
+  },
+  {
+   "company": "Fonzi AI",
+   "role": "Frontend Engineer",
+   "location": "New York, NY Metro (On-site)",
+   "pay": "$165K-$240K/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4496474393",
+   "link": "https://www.linkedin.com/jobs/view/4496474393/",
+   "status": "Applied"
+  },
+  {
+   "company": "Moon Rabbit",
+   "role": "Full Stack Developer",
+   "location": "United States (Remote)",
+   "pay": "$85K/yr + Bonus",
+   "datePosted": "2026-11-17",
+   "jobId": "LinkedIn 4489049172",
+   "link": "https://www.linkedin.com/jobs/view/4489049172/",
+   "status": "Applied"
+  },
+  {
+   "company": "Forward",
+   "role": "UI Engineer",
+   "location": "Santa Clara, CA (On-site)",
+   "pay": "$180K-$200K/yr",
+   "datePosted": "2026-12-07",
+   "jobId": "LinkedIn 4499464496",
+   "link": "https://www.linkedin.com/jobs/view/4499464496/",
+   "status": "Applied"
+  },
+  {
+   "company": "TalentHop",
+   "role": "Web Developer",
+   "location": "United States (Remote)",
+   "pay": "$78.7K-$132.7K/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4496891662",
+   "link": "https://www.linkedin.com/jobs/view/4496891662/",
+   "status": "Needs attention"
   }
  ]
 }
