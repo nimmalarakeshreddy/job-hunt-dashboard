@@ -659,7 +659,7 @@
    "datePosted": "2026-12-03",
    "jobId": "LinkedIn 4497552359",
    "link": "https://www.linkedin.com/jobs/view/4497552359/",
-   "status": "Rejected"
+   "status": "Applied"
   },
   {
    "company": "Super.com",
@@ -689,7 +689,7 @@
    "datePosted": "2026-12-04",
    "jobId": "LinkedIn 4498585572",
    "link": "https://www.linkedin.com/jobs/view/4498585572/",
-   "status": "Rejected"
+   "status": "Applied"
   },
   {
    "company": "Magpie Health Analytics",
@@ -939,7 +939,7 @@
    "datePosted": "2026-12-04",
    "jobId": "LinkedIn 4496145275",
    "link": "https://www.linkedin.com/jobs/view/4496145275/",
-   "status": "Rejected"
+   "status": "Applied"
   },
   {
    "company": "Roland DG",
@@ -1370,86 +1370,6 @@
    "jobId": "Ashby f0f033df-98cb-49ea-9f65-fef071b554ed",
    "link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/f0f033df-98cb-49ea-9f65-fef071b554ed",
    "status": "Available"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "Full stack Java",
-   "location": "Nashua, NH",
-   "pay": "$73/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57691",
-   "link": "https://machinele.com/view_job?mode=apply&id=41291",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "UI/UX Developer",
-   "location": "Alexandria, VA",
-   "pay": "$76/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57688",
-   "link": "https://machinele.com/view_job?mode=apply&id=41288",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "UI/UX Designer",
-   "location": "Los Angeles, CA",
-   "pay": "$62/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57681",
-   "link": "https://machinele.com/view_job?mode=apply&id=41281",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "Senior React.js Developer",
-   "location": "Phoenix, AZ",
-   "pay": "$68/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57673",
-   "link": "https://machinele.com/view_job?mode=apply&id=41273",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "Senior Java Full Stack Developer",
-   "location": "Dallas, TX",
-   "pay": "$75/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57671",
-   "link": "https://machinele.com/view_job?mode=apply&id=41271",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "Java Fullstack Developer",
-   "location": "Mclean, VA",
-   "pay": "$74/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57638",
-   "link": "https://machinele.com/view_job?mode=apply&id=41238",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "UX Designer",
-   "location": "Dallas, TX (Remote)",
-   "pay": "$85/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57636",
-   "link": "https://machinele.com/view_job?mode=apply&id=41236",
-   "status": "Applied"
-  },
-  {
-   "company": "Machine Learning Technologies LLC",
-   "role": "Senior Full Stack Developer",
-   "location": "Jersey City, NJ",
-   "pay": "$75/hr",
-   "datePosted": "2026-12-08",
-   "jobId": "J57634",
-   "link": "https://machinele.com/view_job?mode=apply&id=41234",
-   "status": "Applied"
   },
   {
    "company": "Air Apps",
