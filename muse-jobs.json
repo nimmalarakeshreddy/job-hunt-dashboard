@@ -1510,6 +1510,16 @@
    "jobId": "LinkedIn 4500051038",
    "link": "https://www.linkedin.com/jobs/view/4500051038/",
    "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "React Developer",
+   "location": "Columbus, GA",
+   "pay": "$73/hr",
+   "datePosted": "2026-12-08",
+   "jobId": "J57753",
+   "link": "https://machinele.com/view_job?mode=apply&id=41353&hr_id=3812",
+   "status": "Applied"
   }
  ]
 }
