@@ -1303,7 +1303,7 @@
    "location": "Remote (worldwide)",
    "pay": "-",
    "dateApplied": "2026-12-04",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "-",
    "link": "https://matcha.fm/apply/frontend",
    "resumeLabel": "Corrected master - matcha.fm Design Frontend Engineer",
@@ -2364,6 +2364,42 @@
    "link": "https://www.linkedin.com/jobs/view/4497464144/",
    "resumeLabel": "Tailored - Dexian Full Stack Engineer",
    "resumeUrl": "resumes/Dexian_FullStack-Engineer.pdf.b64"
+  },
+  {
+   "company": "Hebbia",
+   "role": "Frontend Engineer, Agents",
+   "location": "New York, NY (On-site)",
+   "pay": "$160K-$300K/yr",
+   "dateApplied": "2026-12-08",
+   "status": "Applied",
+   "jobId": "LinkedIn 4475883529",
+   "link": "https://www.linkedin.com/jobs/view/4475883529/",
+   "resumeLabel": "Tailored - Hebbia Frontend Engineer, Agents",
+   "resumeUrl": "resumes/Hebbia_Frontend-Engineer-Agents.pdf.b64"
+  },
+  {
+   "company": "Charles Schwab",
+   "role": "Full Stack .NET/Angular Developer",
+   "location": "Austin, TX (Hybrid)",
+   "pay": "$108K-$111K/yr",
+   "dateApplied": "2026-12-08",
+   "status": "Blocked",
+   "jobId": "LinkedIn 4497464225",
+   "link": "https://www.linkedin.com/jobs/view/4497464225/",
+   "resumeLabel": "Tailored - Schwab Full Stack .NET/Angular Developer",
+   "resumeUrl": "resumes/Schwab_FullStack-DotNet-Angular.pdf.b64"
+  },
+  {
+   "company": "Charles Schwab",
+   "role": ".Net Angular Fullstack Engineer",
+   "location": "Southlake, TX (Hybrid)",
+   "pay": "$76.4K-$130.2K/yr",
+   "dateApplied": "2026-12-08",
+   "status": "Blocked",
+   "jobId": "LinkedIn 4497448954",
+   "link": "https://www.linkedin.com/jobs/view/4497448954/",
+   "resumeLabel": "Tailored - Schwab .Net Angular Fullstack Engineer",
+   "resumeUrl": "resumes/Schwab_DotNet-Angular-Fullstack-Engineer.pdf.b64"
   }
  ]
 }

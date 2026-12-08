@@ -1470,6 +1470,36 @@
    "jobId": "LinkedIn 4497464144",
    "link": "https://www.linkedin.com/jobs/view/4497464144/",
    "status": "Applied"
+  },
+  {
+   "company": "Hebbia",
+   "role": "Frontend Engineer, Agents",
+   "location": "New York, NY (On-site)",
+   "pay": "$160K-$300K/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4475883529",
+   "link": "https://www.linkedin.com/jobs/view/4475883529/",
+   "status": "Applied"
+  },
+  {
+   "company": "Charles Schwab",
+   "role": "Full Stack .NET/Angular Developer",
+   "location": "Austin, TX (Hybrid)",
+   "pay": "$108K-$111K/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4497464225",
+   "link": "https://www.linkedin.com/jobs/view/4497464225/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Charles Schwab",
+   "role": ".Net Angular Fullstack Engineer",
+   "location": "Southlake, TX (Hybrid)",
+   "pay": "$76.4K-$130.2K/yr",
+   "datePosted": "2026-12-08",
+   "jobId": "LinkedIn 4497448954",
+   "link": "https://www.linkedin.com/jobs/view/4497448954/",
+   "status": "Needs attention"
   }
  ]
 }
