@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "jobs": [
   {
    "company": "Machine Learning Technologies LLC",
@@ -1519,6 +1519,36 @@
    "datePosted": "2026-12-08",
    "jobId": "J57753",
    "link": "https://machinele.com/view_job?mode=apply&id=41353&hr_id=3812",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UI Lead",
+   "location": "Boston, MA",
+   "pay": "$70/hr",
+   "datePosted": "2026-12-09",
+   "jobId": "J57795",
+   "link": "https://machinele.com/view_job?mode=apply&id=41395",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior Full Stack Developer",
+   "location": "Spring, TX",
+   "pay": "$60/hr",
+   "datePosted": "2026-12-09",
+   "jobId": "J57785",
+   "link": "https://machinele.com/view_job?mode=apply&id=41385",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Software Engineer",
+   "location": "Boston, MA",
+   "pay": "$73/hr",
+   "datePosted": "2026-12-09",
+   "jobId": "J57746",
+   "link": "https://machinele.com/view_job?mode=apply&id=41346",
    "status": "Applied"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "applications": [
   {
    "company": "Machine Learning Technologies LLC",
@@ -2423,6 +2423,42 @@
    "jobId": "J57753",
    "link": "https://machinele.com/view_job?mode=apply&id=41353&hr_id=3812",
    "resumeLabel": "Tailored - ML Technologies React Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "UI Lead",
+   "location": "Boston, MA",
+   "pay": "$70/hr",
+   "dateApplied": "2026-12-09",
+   "status": "Applied",
+   "jobId": "J57795",
+   "link": "https://machinele.com/view_job?mode=apply&id=41395",
+   "resumeLabel": "Tailored - ML Technologies UI Lead",
+   "resumeUrl": null
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Senior Full Stack Developer",
+   "location": "Spring, TX",
+   "pay": "$60/hr",
+   "dateApplied": "2026-12-09",
+   "status": "Applied",
+   "jobId": "J57785",
+   "link": "https://machinele.com/view_job?mode=apply&id=41385",
+   "resumeLabel": "Tailored - ML Technologies Senior Full Stack Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Software Engineer",
+   "location": "Boston, MA",
+   "pay": "$73/hr",
+   "dateApplied": "2026-12-09",
+   "status": "Applied",
+   "jobId": "J57746",
+   "link": "https://machinele.com/view_job?mode=apply&id=41346",
+   "resumeLabel": "Tailored - ML Technologies Software Engineer",
    "resumeUrl": null
   }
  ]
