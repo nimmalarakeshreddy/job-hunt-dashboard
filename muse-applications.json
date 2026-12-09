@@ -2460,6 +2460,54 @@
    "link": "https://machinele.com/view_job?mode=apply&id=41346",
    "resumeLabel": "Tailored - ML Technologies Software Engineer",
    "resumeUrl": null
+  },
+  {
+   "company": "Verkada",
+   "role": "Senior Frontend Engineer - Web Platform",
+   "location": "San Mateo, CA",
+   "pay": "$130,000-$280,000",
+   "dateApplied": "2026-12-09",
+   "status": "Applied",
+   "jobId": "5313909007",
+   "link": "https://job-boards.greenhouse.io/verkada/jobs/5313909007",
+   "resumeLabel": "Tailored - Verkada Senior Frontend Engineer Web Platform",
+   "resumeUrl": null
+  },
+  {
+   "company": "Gravie",
+   "role": "Software Engineer - AI Native",
+   "location": "Remote, US",
+   "pay": "$106,000-$141,500",
+   "dateApplied": "2026-12-09",
+   "status": "Applied",
+   "jobId": "4490849297",
+   "link": "https://www.linkedin.com/jobs/view/4490849297/",
+   "resumeLabel": "Tailored - Gravie Software Engineer AI Native",
+   "resumeUrl": null
+  },
+  {
+   "company": "Underdog",
+   "role": "Full Stack Engineer",
+   "location": "Remote, US",
+   "pay": "$265,000",
+   "dateApplied": "2026-12-09",
+   "status": "Blocked",
+   "jobId": "4498535011",
+   "link": "https://www.linkedin.com/jobs/view/4498535011/",
+   "resumeLabel": "Tailored - Underdog Full Stack Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Cardinal Health",
+   "role": "Engineer, Application Development and Maintenance",
+   "location": "Remote, US",
+   "pay": "$96,300-$137,600",
+   "dateApplied": "2026-12-09",
+   "status": "Blocked",
+   "jobId": "4497956827",
+   "link": "https://www.linkedin.com/jobs/view/4497956827/",
+   "resumeLabel": "Tailored - Cardinal Health Engineer Application Development",
+   "resumeUrl": null
   }
  ]
 }

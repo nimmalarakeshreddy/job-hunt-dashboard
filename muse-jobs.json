@@ -1550,6 +1550,46 @@
    "jobId": "J57746",
    "link": "https://machinele.com/view_job?mode=apply&id=41346",
    "status": "Applied"
+  },
+  {
+   "company": "Verkada",
+   "role": "Senior Frontend Engineer - Web Platform",
+   "location": "San Mateo, CA",
+   "pay": "$130,000-$280,000",
+   "datePosted": "2026-12-02",
+   "jobId": "5313909007",
+   "link": "https://job-boards.greenhouse.io/verkada/jobs/5313909007",
+   "status": "Applied"
+  },
+  {
+   "company": "Gravie",
+   "role": "Software Engineer - AI Native",
+   "location": "Remote, US",
+   "pay": "$106,000-$141,500",
+   "datePosted": "2026-12-09",
+   "jobId": "4490849297",
+   "link": "https://www.linkedin.com/jobs/view/4490849297/",
+   "status": "Applied"
+  },
+  {
+   "company": "Underdog",
+   "role": "Full Stack Engineer",
+   "location": "Remote, US",
+   "pay": "$265,000",
+   "datePosted": "2026-12-09",
+   "jobId": "4498535011",
+   "link": "https://www.linkedin.com/jobs/view/4498535011/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Cardinal Health",
+   "role": "Engineer, Application Development and Maintenance",
+   "location": "Remote, US",
+   "pay": "$96,300-$137,600",
+   "datePosted": "2026-12-09",
+   "jobId": "4497956827",
+   "link": "https://www.linkedin.com/jobs/view/4497956827/",
+   "status": "Needs attention"
   }
  ]
 }
