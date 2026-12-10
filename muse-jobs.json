@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "jobs": [
   {
    "company": "Machine Learning Technologies LLC",
@@ -1620,6 +1620,16 @@
    "jobId": "",
    "link": "https://scholarshipdb.net/jobs-in-United-States/Front-End-Word-Press-Developer-University-Information-Services-Georgetown-University=cNuFMPGA7xGUaAAlkGUTnw",
    "status": "Needs attention"
+  },
+  {
+   "company": "Wipro",
+   "role": "Senior Front-End Engineer (React & Live Streaming)",
+   "location": "Austin, TX",
+   "pay": "$45,000-$110,000",
+   "datePosted": "2026-12-10",
+   "jobId": "214452",
+   "link": "https://careers.wipro.com/job/Senior-Front-End-Engineer-%28React-&-Live-Streaming%29/214452-en_US/",
+   "status": "Applied"
   }
  ]
 }
