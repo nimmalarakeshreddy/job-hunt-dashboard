@@ -1750,6 +1750,26 @@
    "jobId": "4500860122",
    "link": "https://www.linkedin.com/jobs/view/4500860122/",
    "status": "Applied"
+  },
+  {
+   "company": "Scout Motors",
+   "role": "Senior Software Engineer, Front End (Customer Experience)",
+   "location": "San Ramon, CA (Hybrid)",
+   "pay": "$140K-$170K",
+   "datePosted": "2026-12-10",
+   "jobId": "4498759796",
+   "link": "https://www.linkedin.com/jobs/view/4498759796/",
+   "status": "Applied"
+  },
+  {
+   "company": "CFS",
+   "role": "Frontend Engineer",
+   "location": "Fort Wayne, IN",
+   "pay": "$85K-$100K",
+   "datePosted": "2026-12-10",
+   "jobId": "4498319997",
+   "link": "https://www.linkedin.com/jobs/view/4498319997/",
+   "status": "Applied"
   }
  ]
 }
