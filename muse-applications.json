@@ -2635,7 +2635,7 @@
    "location": "Mountain View, CA (Hybrid)",
    "pay": "$155K-$185K",
    "dateApplied": "2026-12-10",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "4476914147",
    "link": "https://www.linkedin.com/jobs/view/4476914147/",
    "resumeLabel": "Tailored - Otter.ai Software Engineer, Frontend",
@@ -2915,6 +2915,42 @@
    "jobId": "4499185616",
    "link": "https://www.linkedin.com/jobs/view/4499185616/",
    "resumeLabel": "Tailored - Netrolynx Frontend Developer Angular (not submitted, BairesDev Cloudflare check)",
+   "resumeUrl": null
+  },
+  {
+   "company": "Randstad Digital",
+   "role": "React Developer",
+   "location": "Saint Paul, MN (On-site)",
+   "pay": "$60-$70/hr",
+   "dateApplied": "2026-12-11",
+   "status": "Applied",
+   "jobId": "dice-randstad-react-2026-12-11",
+   "link": "https://www.dice.com/jobs?q=react+developer",
+   "resumeLabel": "Tailored - Randstad Digital React Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Front-End Engineer (J58230)",
+   "location": "Whippany, NJ",
+   "pay": "$73/hr C2C",
+   "dateApplied": "2026-12-11",
+   "status": "Applied",
+   "jobId": "J58230",
+   "link": "https://machinele.com/view_job?mode=apply&id=41830",
+   "resumeLabel": "Tailored - Machine Learning Technologies Front-End Engineer J58230",
+   "resumeUrl": null
+  },
+  {
+   "company": "Endear",
+   "role": "Product Engineer",
+   "location": "United States (Remote)",
+   "pay": "$125K-$160K",
+   "dateApplied": "2026-12-11",
+   "status": "Blocked",
+   "jobId": "himalayas-endear-product-engineer",
+   "link": "https://himalayas.app/companies/endear/jobs/product-engineer",
+   "resumeLabel": "Tailored - Endear Product Engineer (not submitted, Himalayas sign-in)",
    "resumeUrl": null
   }
  ]

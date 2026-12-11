@@ -1719,7 +1719,7 @@
    "datePosted": "2026-12-10",
    "jobId": "4476914147",
    "link": "https://www.linkedin.com/jobs/view/4476914147/",
-   "status": "Applied"
+   "status": "Rejected"
   },
   {
    "company": "Hinge Health",
@@ -1939,6 +1939,36 @@
    "datePosted": "2026-12-11",
    "jobId": "4499185616",
    "link": "https://www.linkedin.com/jobs/view/4499185616/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Randstad Digital",
+   "role": "React Developer",
+   "location": "Saint Paul, MN (On-site)",
+   "pay": "$60-$70/hr",
+   "datePosted": "2026-12-11",
+   "jobId": "dice-randstad-react-2026-12-11",
+   "link": "https://www.dice.com/jobs?q=react+developer",
+   "status": "Applied"
+  },
+  {
+   "company": "Machine Learning Technologies LLC",
+   "role": "Front-End Engineer (J58230)",
+   "location": "Whippany, NJ",
+   "pay": "$73/hr C2C",
+   "datePosted": "2026-12-11",
+   "jobId": "J58230",
+   "link": "https://machinele.com/view_job?mode=apply&id=41830",
+   "status": "Applied"
+  },
+  {
+   "company": "Endear",
+   "role": "Product Engineer",
+   "location": "United States (Remote)",
+   "pay": "$125K-$160K",
+   "datePosted": "2026-12-11",
+   "jobId": "himalayas-endear-product-engineer",
+   "link": "https://himalayas.app/companies/endear/jobs/product-engineer",
    "status": "Needs attention"
   }
  ]
