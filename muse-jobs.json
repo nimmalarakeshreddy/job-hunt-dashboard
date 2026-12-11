@@ -1970,6 +1970,36 @@
    "jobId": "himalayas-endear-product-engineer",
    "link": "https://himalayas.app/companies/endear/jobs/product-engineer",
    "status": "Needs attention"
+  },
+  {
+   "company": "Arrive Logistics",
+   "role": "Senior Software Engineer (Frontend)",
+   "location": "Chicago, IL (Hybrid)",
+   "pay": "$145K-$185K",
+   "datePosted": "2026-12-11",
+   "jobId": "linkedin-4501517792",
+   "link": "https://www.linkedin.com/jobs/view/4501517792/",
+   "status": "Applied"
+  },
+  {
+   "company": "AMISEQ",
+   "role": "Senior Software Engineer - Frontend / Full Stack",
+   "location": "United States (Remote)",
+   "pay": "Contract",
+   "datePosted": "2026-12-11",
+   "jobId": "linkedin-4501519729",
+   "link": "https://www.linkedin.com/jobs/view/4501519729/",
+   "status": "Applied"
+  },
+  {
+   "company": "Wealthfront",
+   "role": "Software Engineer, Frontend",
+   "location": "United States (Remote)",
+   "pay": "$150K-$189K",
+   "datePosted": "2026-12-11",
+   "jobId": "himalayas-wealthfront-software-engineer-frontend",
+   "link": "https://himalayas.app/companies/wealthfront/jobs/software-engineer-frontend",
+   "status": "Needs attention"
   }
  ]
 }
