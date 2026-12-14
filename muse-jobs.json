@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-14",
  "jobs": [
   {
    "company": "Machine Learning Technologies LLC",
@@ -1969,6 +1969,36 @@
    "datePosted": "2026-12-11",
    "jobId": "himalayas-endear-product-engineer",
    "link": "https://himalayas.app/companies/endear/jobs/product-engineer",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Seer",
+   "role": "Design Engineer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$150K-$225K",
+   "datePosted": "2026-12-14",
+   "jobId": "4501980009",
+   "link": "https://www.linkedin.com/jobs/view/4501980009/",
+   "status": "Applied"
+  },
+  {
+   "company": "Intuitive",
+   "role": "Sr. Frontend Software Developer",
+   "location": "Sunnyvale, CA (Hybrid)",
+   "pay": "$188,600-$271,400",
+   "datePosted": "2026-12-11",
+   "jobId": "JOB222424",
+   "link": "https://careers.intuitive.com/en/jobs/744000166723889/JOB222424/sr-frontend-software-developer/",
+   "status": "Applied"
+  },
+  {
+   "company": "Humana Inc.",
+   "role": "Senior Full Stack Engineer - NBA",
+   "location": "Remote, United States",
+   "pay": "$106,900-$147,000",
+   "datePosted": "2026-12-11",
+   "jobId": "R-426819",
+   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Senior-Full-Stack-Engineer---NBA_R-426819",
    "status": "Needs attention"
   }
  ]
