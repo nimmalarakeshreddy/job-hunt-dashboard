@@ -2,6 +2,42 @@
   "updatedAt": "2026-12-14",
   "applications": [
     {
+      "company": "Picnic",
+      "role": "Senior Frontend Engineer",
+      "location": "New York, NY (On-site)",
+      "pay": "$176,000-$242,000",
+      "dateApplied": "2026-12-14",
+      "status": "Applied",
+      "jobId": "8584383002",
+      "link": "https://job-boards.greenhouse.io/try-picnic/jobs/8584383002",
+      "resumeLabel": "Tailored - Picnic Senior Frontend Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "TekWissen",
+      "role": "Sr React JS Developer",
+      "location": "Bentonville, AR (Hybrid)",
+      "pay": "$45/hr",
+      "dateApplied": "2026-12-14",
+      "status": "Applied",
+      "jobId": "4501230995",
+      "link": "https://www.linkedin.com/jobs/view/4501230995/",
+      "resumeLabel": "Tailored - TekWissen Sr React JS Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "CBTS",
+      "role": "Full Stack Engineer",
+      "location": "Dallas, TX (Hybrid)",
+      "pay": "$65-$70/hr",
+      "dateApplied": "2026-12-14",
+      "status": "Applied",
+      "jobId": "4501250328",
+      "link": "https://www.linkedin.com/jobs/view/4501250328/",
+      "resumeLabel": "Tailored - CBTS Full Stack Engineer",
+      "resumeUrl": null
+    },
+    {
       "company": "Boston Data Pro, LLC",
       "role": "Angular Developer",
       "location": "Frisco, TX (Hybrid)",
