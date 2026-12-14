@@ -2,6 +2,18 @@
   "updatedAt": "2026-12-14",
   "applications": [
     {
+      "company": "InRhythm",
+      "role": "Senior Frontend Developer (Angular)",
+      "location": "Dallas, TX (Hybrid)",
+      "pay": "Not stated",
+      "dateApplied": "2026-12-14",
+      "status": "Applied",
+      "jobId": "4501267013",
+      "link": "https://www.linkedin.com/jobs/view/4501267013/",
+      "resumeLabel": "Tailored - InRhythm Senior Frontend Developer Angular",
+      "resumeUrl": null
+    },
+    {
       "company": "Picnic",
       "role": "Senior Frontend Engineer",
       "location": "New York, NY (On-site)",
@@ -2743,7 +2755,7 @@
       "location": "San Ramon, CA (Hybrid)",
       "pay": "$140K-$170K",
       "dateApplied": "2026-12-10",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "4498759796",
       "link": "https://www.linkedin.com/jobs/view/4498759796/",
       "resumeLabel": "Tailored - Scout Motors Senior Software Engineer Front End",
@@ -2851,7 +2863,7 @@
       "location": "United States (Remote)",
       "pay": "$165,000-$178,000",
       "dateApplied": "2026-12-11",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "",
       "link": "https://jobs.ashbyhq.com/coder/2830686f-8f1e-480e-9f14-d58b083e211c",
       "resumeLabel": "Tailored - Coder Senior Design Engineer",
