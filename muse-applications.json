@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-15T18:40:24.848793+00:00",
+  "updatedAt": "2026-12-15T22:11:16.150452+00:00",
   "applications": [
+    {
+      "company": "Compass",
+      "role": "Senior Software Engineer I - Front End",
+      "location": "Bellevue, WA (Hybrid)",
+      "pay": "$149,580-$166,200",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "8249576",
+      "link": "https://www.compass.com/careers/?gh_jid=8249576",
+      "resumeLabel": "Tailored - Compass Senior Software Engineer Front End",
+      "resumeUrl": null
+    },
+    {
+      "company": "Majesco",
+      "role": "Lead Web Developer - Full Stack WordPress Developer",
+      "location": "United States (Remote)",
+      "pay": "$70,000-$90,000",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "5562",
+      "link": "https://fa-emad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/5562",
+      "resumeLabel": "Tailored - Majesco Lead Web Developer WordPress",
+      "resumeUrl": null
+    },
+    {
+      "company": "CCS IT",
+      "role": "Front-End Software Engineer - React Developer",
+      "location": "California (Contract)",
+      "pay": "",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "2026-8462",
+      "link": "https://www.dice.com/jobs?selectedJobId=7fd747a1-7cba-4a16-90ae-d2593fa8c059",
+      "resumeLabel": "Tailored - CCS IT Front-End React Developer",
+      "resumeUrl": null
+    },
     {
       "company": "Skill",
       "role": "WordPress Developer & Website Support Specialist",
