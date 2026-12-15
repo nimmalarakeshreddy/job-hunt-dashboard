@@ -3096,6 +3096,102 @@
       "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Senior-Full-Stack-Engineer---NBA_R-426819",
       "resumeLabel": "Tailored - Humana Senior Full Stack Engineer NBA (not submitted, Workday account)",
       "resumeUrl": null
+    },
+    {
+      "company": "OnTrac AI",
+      "role": "Front End Engineer",
+      "location": "Bloomfield Hills, MI (Hybrid)",
+      "pay": "",
+      "dateApplied": "2026-12-15",
+      "status": "Blocked",
+      "jobId": "4502609018",
+      "link": "https://www.linkedin.com/jobs/view/4502609018/",
+      "resumeLabel": "Tailored - OnTrac AI Front End Engineer (not submitted, Cloudflare)",
+      "resumeUrl": null
+    },
+    {
+      "company": "Dragos, Inc.",
+      "role": "Senior Software Engineer - UI/UX",
+      "location": "United States (Remote)",
+      "pay": "$165K",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "4494079241",
+      "link": "https://www.linkedin.com/jobs/view/4494079241/",
+      "resumeLabel": "Tailored - Dragos Senior Software Engineer UI UX",
+      "resumeUrl": null
+    },
+    {
+      "company": "AI Fund",
+      "role": "Fullstack Engineer",
+      "location": "Mountain View, CA (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "4493916587",
+      "link": "https://www.linkedin.com/jobs/view/4493916587/",
+      "resumeLabel": "Tailored - AI Fund Fullstack Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Horizontal Talent",
+      "role": "Senior Software Engineer - React",
+      "location": "Philadelphia, PA (On-site)",
+      "pay": "$62-$76/hr",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "001c5e69-98b2-46b9-92df-f0c58d6dc127",
+      "link": "https://www.dice.com/job-detail/001c5e69-98b2-46b9-92df-f0c58d6dc127",
+      "resumeLabel": "Tailored - Horizontal Talent Senior React Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Kforce",
+      "role": "FS TypeScript REST API Angular Socket.IO",
+      "location": "Durham, NC (On-site)",
+      "pay": "$64-$74/hr",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "dd8cc772-3756-4126-aab8-76ff36f18fa2",
+      "link": "https://www.dice.com/job-detail/dd8cc772-3756-4126-aab8-76ff36f18fa2",
+      "resumeLabel": "Tailored - Kforce Full Stack TypeScript Angular",
+      "resumeUrl": null
+    },
+    {
+      "company": "Kensho Technologies",
+      "role": "Senior Full-Stack Software Engineer (JavaScript)",
+      "location": "Cambridge, MA (Hybrid)",
+      "pay": "$150K-$225K",
+      "dateApplied": "2026-12-15",
+      "status": "Blocked",
+      "jobId": "4366932787",
+      "link": "https://www.linkedin.com/jobs/view/4366932787/",
+      "resumeLabel": "Tailored - Kensho Senior Full Stack JavaScript (not submitted, Workday account)",
+      "resumeUrl": null
+    },
+    {
+      "company": "SmartRent",
+      "role": "Senior Software Engineer",
+      "location": "Phoenix, AZ (Hybrid)",
+      "pay": "",
+      "dateApplied": "2026-12-15",
+      "status": "Blocked",
+      "jobId": "4469292617",
+      "link": "https://www.linkedin.com/jobs/view/4469292617/",
+      "resumeLabel": "Tailored - SmartRent Senior Software Engineer (not submitted, non-compete question)",
+      "resumeUrl": null
+    },
+    {
+      "company": "MiniMed",
+      "role": "Software Engineer II",
+      "location": "Northridge, CA (On-site)",
+      "pay": "$87K-$149K",
+      "dateApplied": "2026-12-15",
+      "status": "Blocked",
+      "jobId": "4499476292",
+      "link": "https://www.linkedin.com/jobs/view/4499476292/",
+      "resumeLabel": "Tailored - MiniMed Software Engineer II (not submitted, Workday account)",
+      "resumeUrl": null
     }
   ]
 }
