@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "applications": [
+    {
+      "company": "Skill",
+      "role": "WordPress Developer & Website Support Specialist",
+      "location": "Shawnee, KS (Remote)",
+      "pay": "$50-$65/hr",
+      "dateApplied": "2026-12-15",
+      "status": "Applied",
+      "jobId": "4500727126",
+      "link": "https://www.linkedin.com/jobs/view/4500727126/",
+      "resumeLabel": "Tailored - Skill WordPress Developer",
+      "resumeUrl": null
+    },
     {
       "company": "InRhythm",
       "role": "Senior Frontend Developer (Angular)",
