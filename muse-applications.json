@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-16T18:19:46.628718+00:00",
+  "updatedAt": "2026-12-16T20:34:50.943189+00:00",
   "applications": [
+    {
+      "company": "Compunnel Inc.",
+      "role": "Frontend Developer (Mid Level)",
+      "location": "New York, NY (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-16",
+      "status": "Applied",
+      "jobId": "CHODC6410819",
+      "link": "https://www.dice.com/jobs/detail/f9a039ecbfe9e1e725d2a25d4b62a8f2",
+      "resumeLabel": "Tailored - Compunnel Frontend Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Fastline Marketing Group",
+      "role": "Word Press Developer",
+      "location": "Buckner, KY (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-16",
+      "status": "Applied",
+      "jobId": "4501616261",
+      "link": "https://www.linkedin.com/jobs/view/4501616261/",
+      "resumeLabel": "Tailored - Fastline Marketing Group WordPress Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Tepa Companies",
+      "role": "Software Engineer, Front-End Systems",
+      "location": "Alexandria, VA (Hybrid)",
+      "pay": "$110,000-$140,000",
+      "dateApplied": "2026-12-16",
+      "status": "Blocked",
+      "jobId": "4501612026",
+      "link": "https://www.linkedin.com/jobs/view/4501612026/",
+      "resumeLabel": "Tailored - Tepa Companies Software Engineer Front-End Systems",
+      "resumeUrl": null
+    },
     {
       "company": "Recruiting from Scratch",
       "role": "Senior Frontend Engineer",
