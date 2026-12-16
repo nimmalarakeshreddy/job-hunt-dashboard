@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-15T22:11:16.150452+00:00",
+  "updatedAt": "2026-12-16T15:56:39.719170+00:00",
   "applications": [
+    {
+      "company": "Aptino, Inc.",
+      "role": "Jr. React Developer",
+      "location": "Seattle, WA (On-site, Contract)",
+      "pay": "",
+      "dateApplied": "2026-12-16",
+      "status": "Applied",
+      "jobId": "9166841",
+      "link": "https://www.dice.com/job-applications/be196343-699c-45fb-bc03-7b5988fdf703/wizard/success",
+      "resumeLabel": "Tailored - Aptino Jr React Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "The Trade Desk",
+      "role": "Front-End Engineer II - Data Marketplace Experiences",
+      "location": "New York, NY",
+      "pay": "$103,200-$189,200",
+      "dateApplied": "2026-12-16",
+      "status": "Applied",
+      "jobId": "5294066007",
+      "link": "https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007",
+      "resumeLabel": "Tailored - The Trade Desk Front-End Engineer II",
+      "resumeUrl": null
+    },
     {
       "company": "Compass",
       "role": "Senior Software Engineer I - Front End",
@@ -2839,7 +2863,7 @@
       "location": "San Francisco, CA (On-site)",
       "pay": "$170K-$240K",
       "dateApplied": "2026-12-10",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "4426744716",
       "link": "https://www.linkedin.com/jobs/view/4426744716/",
       "resumeLabel": "Tailored - Sigma Computing Senior Software Engineer, Frontend",
@@ -3259,7 +3283,7 @@
       "location": "Sandy Springs, GA (On-site)",
       "pay": "$120K-$140K",
       "dateApplied": "2026-12-15",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "4501496524",
       "link": "https://www.linkedin.com/jobs/view/4501496524/",
       "resumeLabel": "Tailored - Serenity Healthcare Full Stack Web Developer",
