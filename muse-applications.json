@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-17T16:15:57.522880+00:00",
+ "updatedAt": "2026-12-17T16:56:21.942480+00:00",
  "applications": [
+  {
+   "company": "MACHINE LEARNING TECHNOLOGIES LLC",
+   "role": "UI Developer",
+   "location": "Des Moines, IA (On-site, contract)",
+   "pay": "$73/hr C2C",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "4502338198",
+   "link": "https://www.linkedin.com/jobs/view/4502338198/",
+   "resumeLabel": "Tailored - Machine Learning Technologies UI Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Torentify (Axxellance LTD)",
+   "role": "Frontend Developer - 100% Remote",
+   "location": "United States (Remote)",
+   "pay": "",
+   "dateApplied": "2026-12-17",
+   "status": "Blocked",
+   "jobId": "4503483723",
+   "link": "https://www.linkedin.com/jobs/view/4503483723/",
+   "resumeLabel": "Tailored - Torentify Frontend Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Bloomberg",
+   "role": "Senior WordPress Engineer - Marketing Platforms",
+   "location": "New York, NY (On-site)",
+   "pay": "$160,000-$240,000",
+   "dateApplied": "2026-12-17",
+   "status": "Blocked",
+   "jobId": "4484623382",
+   "link": "https://www.linkedin.com/jobs/view/4484623382/",
+   "resumeLabel": "Tailored - Bloomberg Senior WordPress Engineer",
+   "resumeUrl": null
+  },
   {
    "company": "Compunnel Inc.",
    "role": "Frontend Developer (Mid Level)",
