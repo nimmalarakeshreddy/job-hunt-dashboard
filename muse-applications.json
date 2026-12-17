@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:04:59.969956+00:00",
+ "updatedAt": "2026-12-17T14:56:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -3791,6 +3791,18 @@
    "jobId": "R-102717",
    "link": "https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/San-Francisco/Senior-Software-Engineer--Frontend--Design-Systems_R-102717/apply/applyManually?source=LinkedIn",
    "resumeLabel": "Tailored - Turo Senior Software Engineer Frontend (not submitted, email verification link)",
+   "resumeUrl": null
+  },
+  {
+   "company": "Chooch AI",
+   "role": "Frontend Engineer, Product UI",
+   "location": "United States (Remote)",
+   "pay": "$120K-$150K",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "4503749905",
+   "link": "https://www.linkedin.com/jobs/view/4503749905/",
+   "resumeLabel": "Tailored - Chooch AI Frontend Engineer Product UI",
    "resumeUrl": null
   }
  ]
