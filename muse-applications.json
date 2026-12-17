@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:56:00-06:00",
+ "updatedAt": "2026-12-17T15:47:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -3803,6 +3803,30 @@
    "jobId": "4503749905",
    "link": "https://www.linkedin.com/jobs/view/4503749905/",
    "resumeLabel": "Tailored - Chooch AI Frontend Engineer Product UI",
+   "resumeUrl": null
+  },
+  {
+   "company": "Jump Trading",
+   "role": "Software Engineer | UI Platform",
+   "location": "Chicago, IL (On-site)",
+   "pay": "$200,000-$250,000",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "4502462892",
+   "link": "https://www.linkedin.com/jobs/view/4502462892/",
+   "resumeLabel": "Tailored - Jump Trading Software Engineer UI Platform",
+   "resumeUrl": null
+  },
+  {
+   "company": "Jobgether",
+   "role": "Software Engineer - Frontend",
+   "location": "United States (Remote)",
+   "pay": "$92,000-$135,000",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "4502375345",
+   "link": "https://www.linkedin.com/jobs/view/4502375345/",
+   "resumeLabel": "Tailored - Jobgether Software Engineer Frontend",
    "resumeUrl": null
   }
  ]
