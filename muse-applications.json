@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:34:50.943189+00:00",
+  "updatedAt": "2026-12-17",
   "applications": [
     {
       "company": "Compunnel Inc.",
@@ -3527,6 +3527,150 @@
       "jobId": "4501497970",
       "link": "https://www.linkedin.com/jobs/view/4501497970/",
       "resumeLabel": "Tailored - Goodlabs Senior Full Stack Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "WRITER",
+      "role": "Design Engineer (US)",
+      "location": "Austin, TX (Hybrid)",
+      "pay": "$129K-$234K",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4503426254",
+      "link": "https://www.linkedin.com/jobs/view/4503426254/",
+      "resumeLabel": "Tailored - WRITER Design Engineer (US)",
+      "resumeUrl": null
+    },
+    {
+      "company": "Remitly",
+      "role": "Senior Frontend Engineer",
+      "location": "Seattle, WA (Hybrid)",
+      "pay": "$180K-$225K",
+      "dateApplied": "2026-12-17",
+      "status": "Blocked",
+      "jobId": "4495249641",
+      "link": "https://www.linkedin.com/jobs/view/4495249641/",
+      "resumeLabel": "Tailored - Remitly Senior Frontend Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "LangChain",
+      "role": "Senior Frontend Engineer",
+      "location": "San Francisco, CA (On-site)",
+      "pay": "$175K-$240K",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4502339336",
+      "link": "https://www.linkedin.com/jobs/view/4502339336/",
+      "resumeLabel": "Tailored - LangChain Senior Frontend Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Anrok",
+      "role": "Software Engineer",
+      "location": "SF Bay Area (On-site)",
+      "pay": "$165K-$250K",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4503401376",
+      "link": "https://www.linkedin.com/jobs/view/4503401376/",
+      "resumeLabel": "Tailored - Anrok Software Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "ECI Software Solutions",
+      "role": "Senior Web Developer",
+      "location": "United States (Remote)",
+      "pay": "",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4494747171",
+      "link": "https://www.linkedin.com/jobs/view/4494747171/",
+      "resumeLabel": "Tailored - ECI Software Solutions Senior Web Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Photon",
+      "role": "Full Stack Developer (Angular + NodeJs)",
+      "location": "Durham, NC (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4487354590",
+      "link": "https://www.linkedin.com/jobs/view/4487354590/",
+      "resumeLabel": "Tailored - Photon Full Stack Developer (Angular + NodeJs)",
+      "resumeUrl": null
+    },
+    {
+      "company": "Nityo Infotech",
+      "role": "Angular UI Developer",
+      "location": "Jersey City, NJ (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4503401089",
+      "link": "https://www.linkedin.com/jobs/view/4503401089/",
+      "resumeLabel": "Tailored - Nityo Infotech Angular UI Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Virtualan Software, LLC",
+      "role": "Senior UI Developer - React.js",
+      "location": "Dallas, TX (Hybrid)",
+      "pay": "",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "4503720043",
+      "link": "https://www.linkedin.com/jobs/view/4503720043/",
+      "resumeLabel": "Tailored - Virtualan Software, LLC Senior UI Developer - React.js",
+      "resumeUrl": null
+    },
+    {
+      "company": "Crewlia",
+      "role": "Senior Frontend Developer (Remote)",
+      "location": "United States (Remote)",
+      "pay": "$50-$100/hr",
+      "dateApplied": "2026-12-17",
+      "status": "Blocked",
+      "jobId": "4503702199",
+      "link": "https://www.linkedin.com/jobs/view/4503702199/",
+      "resumeLabel": "Tailored - Crewlia Senior Frontend Developer (Remote)",
+      "resumeUrl": null
+    },
+    {
+      "company": "University of Southern California",
+      "role": "Web Development and Accessibility Specialist",
+      "location": "Los Angeles, CA (On-site)",
+      "pay": "$45.70-$47.13/hr",
+      "dateApplied": "2026-12-17",
+      "status": "Applied",
+      "jobId": "REQ20183793",
+      "link": "",
+      "resumeLabel": "Tailored - University of Southern California Web Development and Accessibility Specialist",
+      "resumeUrl": null
+    },
+    {
+      "company": "Concentrix",
+      "role": "Software Engineer - Frontend",
+      "location": "Nebraska (Remote)",
+      "pay": "$92K-$135K",
+      "dateApplied": "2026-12-17",
+      "status": "Blocked",
+      "jobId": "4501648497",
+      "link": "https://www.linkedin.com/jobs/view/4501648497/",
+      "resumeLabel": "Tailored - Concentrix Software Engineer - Frontend",
+      "resumeUrl": null
+    },
+    {
+      "company": "Nelnet",
+      "role": "Engineer III, UI/UX Design System",
+      "location": "Lincoln, NE (On-site)",
+      "pay": "$90K-$115K",
+      "dateApplied": "2026-12-17",
+      "status": "Blocked",
+      "jobId": "4502304196",
+      "link": "https://www.linkedin.com/jobs/view/4502304196/",
+      "resumeLabel": "Tailored - Nelnet Engineer III, UI/UX Design System",
       "resumeUrl": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:34:50.943189+00:00",
+  "updatedAt": "2026-12-17",
   "jobs": [
     {
       "company": "Compunnel Inc.",
@@ -2239,6 +2239,126 @@
       "datePosted": "2026-12-15",
       "jobId": "261014332",
       "link": "https://jobs.citi.com/job/-/-/287/104616052304",
+      "status": "Needs attention"
+    },
+    {
+      "company": "WRITER",
+      "role": "Design Engineer (US)",
+      "location": "Austin, TX (Hybrid)",
+      "pay": "$129K-$234K",
+      "datePosted": "2026-12-17",
+      "jobId": "4503426254",
+      "link": "https://www.linkedin.com/jobs/view/4503426254/",
+      "status": "Applied"
+    },
+    {
+      "company": "Remitly",
+      "role": "Senior Frontend Engineer",
+      "location": "Seattle, WA (Hybrid)",
+      "pay": "$180K-$225K",
+      "datePosted": "2026-12-17",
+      "jobId": "4495249641",
+      "link": "https://www.linkedin.com/jobs/view/4495249641/",
+      "status": "Needs attention"
+    },
+    {
+      "company": "LangChain",
+      "role": "Senior Frontend Engineer",
+      "location": "San Francisco, CA (On-site)",
+      "pay": "$175K-$240K",
+      "datePosted": "2026-12-17",
+      "jobId": "4502339336",
+      "link": "https://www.linkedin.com/jobs/view/4502339336/",
+      "status": "Applied"
+    },
+    {
+      "company": "Anrok",
+      "role": "Software Engineer",
+      "location": "SF Bay Area (On-site)",
+      "pay": "$165K-$250K",
+      "datePosted": "2026-12-17",
+      "jobId": "4503401376",
+      "link": "https://www.linkedin.com/jobs/view/4503401376/",
+      "status": "Applied"
+    },
+    {
+      "company": "ECI Software Solutions",
+      "role": "Senior Web Developer",
+      "location": "United States (Remote)",
+      "pay": "",
+      "datePosted": "2026-12-17",
+      "jobId": "4494747171",
+      "link": "https://www.linkedin.com/jobs/view/4494747171/",
+      "status": "Applied"
+    },
+    {
+      "company": "Photon",
+      "role": "Full Stack Developer (Angular + NodeJs)",
+      "location": "Durham, NC (On-site)",
+      "pay": "",
+      "datePosted": "2026-12-17",
+      "jobId": "4487354590",
+      "link": "https://www.linkedin.com/jobs/view/4487354590/",
+      "status": "Applied"
+    },
+    {
+      "company": "Nityo Infotech",
+      "role": "Angular UI Developer",
+      "location": "Jersey City, NJ (On-site)",
+      "pay": "",
+      "datePosted": "2026-12-17",
+      "jobId": "4503401089",
+      "link": "https://www.linkedin.com/jobs/view/4503401089/",
+      "status": "Applied"
+    },
+    {
+      "company": "Virtualan Software, LLC",
+      "role": "Senior UI Developer - React.js",
+      "location": "Dallas, TX (Hybrid)",
+      "pay": "",
+      "datePosted": "2026-12-17",
+      "jobId": "4503720043",
+      "link": "https://www.linkedin.com/jobs/view/4503720043/",
+      "status": "Applied"
+    },
+    {
+      "company": "Crewlia",
+      "role": "Senior Frontend Developer (Remote)",
+      "location": "United States (Remote)",
+      "pay": "$50-$100/hr",
+      "datePosted": "2026-12-17",
+      "jobId": "4503702199",
+      "link": "https://www.linkedin.com/jobs/view/4503702199/",
+      "status": "Needs attention"
+    },
+    {
+      "company": "University of Southern California",
+      "role": "Web Development and Accessibility Specialist",
+      "location": "Los Angeles, CA (On-site)",
+      "pay": "$45.70-$47.13/hr",
+      "datePosted": "2026-12-17",
+      "jobId": "REQ20183793",
+      "link": "",
+      "status": "Applied"
+    },
+    {
+      "company": "Concentrix",
+      "role": "Software Engineer - Frontend",
+      "location": "Nebraska (Remote)",
+      "pay": "$92K-$135K",
+      "datePosted": "2026-12-17",
+      "jobId": "4501648497",
+      "link": "https://www.linkedin.com/jobs/view/4501648497/",
+      "status": "Needs attention"
+    },
+    {
+      "company": "Nelnet",
+      "role": "Engineer III, UI/UX Design System",
+      "location": "Lincoln, NE (On-site)",
+      "pay": "$90K-$115K",
+      "datePosted": "2026-12-17",
+      "jobId": "4502304196",
+      "link": "https://www.linkedin.com/jobs/view/4502304196/",
       "status": "Needs attention"
     }
   ]
