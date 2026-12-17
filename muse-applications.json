@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-17T16:56:21.942480+00:00",
+ "updatedAt": "2026-12-17T18:39:37.347263+00:00",
  "applications": [
+  {
+   "company": "Kforce Inc",
+   "role": "Senior Frontend Engineer",
+   "location": "Stamford, CT (Hybrid)",
+   "pay": "$160,000-$180,000",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "4503299339",
+   "link": "https://www.linkedin.com/jobs/view/4503299339/",
+   "resumeLabel": "Tailored - Kforce Senior Frontend Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "University of Wisconsin-Madison",
+   "role": "Front-end Developer",
+   "location": "Madison, WI (Remote anticipated)",
+   "pay": "",
+   "dateApplied": "2026-12-17",
+   "status": "Blocked",
+   "jobId": "4503283312",
+   "link": "https://www.linkedin.com/jobs/view/4503283312/",
+   "resumeLabel": "Tailored - UW-Madison Front-end Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Arkhya Tech Inc.",
+   "role": "UI Developer",
+   "location": "United States (Remote, contract)",
+   "pay": "",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "4503726917",
+   "link": "https://www.linkedin.com/jobs/view/4503726917/",
+   "resumeLabel": "Tailored - Arkhya Tech UI Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Finbott",
+   "role": "Senior Frontend Developer",
+   "location": "Atlanta, GA (In person)",
+   "pay": "$114,282-$139,651",
+   "dateApplied": "2026-12-17",
+   "status": "Applied",
+   "jobId": "585f32c4c04c599b",
+   "link": "https://www.indeed.com/viewjob?jk=585f32c4c04c599b",
+   "resumeLabel": "Tailored - Finbott Senior Frontend Developer",
+   "resumeUrl": null
+  },
   {
    "company": "MACHINE LEARNING TECHNOLOGIES LLC",
    "role": "UI Developer",
