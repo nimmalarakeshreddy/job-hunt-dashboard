@@ -2,6 +2,16 @@
  "updatedAt": "2026-12-17",
  "jobs": [
   {
+   "company": "Compass",
+   "role": "Senior Software Engineer II - Front End",
+   "location": "Boston, MA (also Bellevue, Boca Raton, New York City)",
+   "pay": "$176,800-$196,100",
+   "jobId": "4503754973",
+   "link": "https://www.linkedin.com/jobs/view/4503754973/",
+   "status": "Applied",
+   "datePosted": "2026-12-17"
+  },
+  {
    "company": "Kforce Inc",
    "role": "Senior Frontend Engineer",
    "location": "Stamford, CT (Hybrid)",
