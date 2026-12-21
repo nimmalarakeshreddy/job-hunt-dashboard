@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:53:00-06:00",
+ "updatedAt": "2026-12-21T12:50:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -4043,6 +4043,30 @@
    "jobId": "4406568149",
    "link": "https://www.linkedin.com/jobs/view/4406568149/",
    "resumeLabel": "Tailored - Chalk Frontend Software Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Doppel",
+   "role": "Frontend Engineer, Platform",
+   "location": "San Francisco, CA / New York, NY (Hybrid)",
+   "pay": "$130,000-$275,000",
+   "dateApplied": "2026-12-21",
+   "status": "Applied",
+   "jobId": "4453349499",
+   "link": "https://www.linkedin.com/jobs/view/4453349499/",
+   "resumeLabel": "Tailored - Doppel Frontend Engineer, Platform",
+   "resumeUrl": null
+  },
+  {
+   "company": "DoorDash",
+   "role": "Marketing Web Developer",
+   "location": "United States (Remote)",
+   "pay": "$83,000-$122,000",
+   "dateApplied": "2026-12-21",
+   "status": "Blocked",
+   "jobId": "9ad09d0c1160ed1a",
+   "link": "https://www.indeed.com/viewjob?jk=9ad09d0c1160ed1a",
+   "resumeLabel": "Tailored - DoorDash Marketing Web Developer",
    "resumeUrl": null
   }
  ]
