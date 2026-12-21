@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:51:00-06:00",
+ "updatedAt": "2026-12-21T10:57:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -3959,6 +3959,42 @@
    "jobId": "4480072386",
    "link": "https://www.linkedin.com/jobs/view/4480072386/",
    "resumeLabel": "Tailored - Air Apps React Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Stanford University School of Medicine",
+   "role": "Software Developer 1",
+   "location": "Stanford, CA (Hybrid)",
+   "pay": "$117,567-$136,499",
+   "dateApplied": "2026-12-21",
+   "status": "Applied",
+   "jobId": "4504182133",
+   "link": "https://www.linkedin.com/jobs/view/4504182133/",
+   "resumeLabel": "Tailored - Stanford Software Developer 1",
+   "resumeUrl": null
+  },
+  {
+   "company": "Codazen",
+   "role": "Senior Full Stack Engineer (Contract)",
+   "location": "Irvine, CA (Hybrid)",
+   "pay": "$75-$85/hr",
+   "dateApplied": "2026-12-21",
+   "status": "Applied",
+   "jobId": "6301709004",
+   "link": "https://job-boards.greenhouse.io/codazen/jobs/6301709004",
+   "resumeLabel": "Tailored - Codazen Senior Full Stack Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Turnberry Solutions",
+   "role": "Full Stack Engineer",
+   "location": "Des Moines, IA (Hybrid)",
+   "pay": "$100K-$145K",
+   "dateApplied": "2026-12-21",
+   "status": "Applied",
+   "jobId": "4504132235",
+   "link": "https://www.linkedin.com/jobs/view/4504132235/",
+   "resumeLabel": "Tailored - Turnberry Solutions Full Stack Engineer",
    "resumeUrl": null
   }
  ]

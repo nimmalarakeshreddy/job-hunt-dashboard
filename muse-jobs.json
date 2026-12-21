@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:51:00-06:00",
+ "updatedAt": "2026-12-21T10:57:00-06:00",
  "jobs": [
   {
    "company": "Compass",
@@ -2550,6 +2550,66 @@
    "link": "https://www.linkedin.com/jobs/view/4480072386/",
    "status": "Applied",
    "datePosted": "2026-12-21"
+  },
+  {
+   "company": "Stanford University School of Medicine",
+   "role": "Software Developer 1",
+   "location": "Stanford, CA (Hybrid)",
+   "pay": "$117,567-$136,499",
+   "datePosted": "2026-12-20",
+   "jobId": "4504182133",
+   "link": "https://www.linkedin.com/jobs/view/4504182133/",
+   "status": "Applied"
+  },
+  {
+   "company": "Codazen",
+   "role": "Senior Full Stack Engineer (Contract)",
+   "location": "Irvine, CA (Hybrid)",
+   "pay": "$75-$85/hr",
+   "datePosted": "2026-12-19",
+   "jobId": "6301709004",
+   "link": "https://job-boards.greenhouse.io/codazen/jobs/6301709004",
+   "status": "Applied"
+  },
+  {
+   "company": "Turnberry Solutions",
+   "role": "Full Stack Engineer",
+   "location": "Des Moines, IA (Hybrid)",
+   "pay": "$100K-$145K",
+   "datePosted": "2026-12-20",
+   "jobId": "4504132235",
+   "link": "https://www.linkedin.com/jobs/view/4504132235/",
+   "status": "Applied"
+  },
+  {
+   "company": "GiveDirectly",
+   "role": "Senior Software Engineer (Fundraising)",
+   "location": "Remote, US",
+   "pay": "$181,130",
+   "datePosted": "2026-12-21",
+   "jobId": "4471045051",
+   "link": "https://www.linkedin.com/jobs/view/4471045051/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Stony Brook Medicine",
+   "role": "Web Developer",
+   "location": "East Setauket, NY (On-site)",
+   "pay": "$79,081-$98,852",
+   "datePosted": "2026-12-19",
+   "jobId": "4487364072",
+   "link": "https://www.linkedin.com/jobs/view/4487364072/",
+   "status": "Needs attention"
+  },
+  {
+   "company": "Corporate Tools",
+   "role": "Front-End Web Developer - WFH",
+   "location": "Remote, US",
+   "pay": "$90K-$95K",
+   "datePosted": "2026-12-21",
+   "jobId": "4504591997",
+   "link": "https://www.linkedin.com/jobs/view/4504591997/",
+   "status": "Needs attention"
   }
  ]
 }
