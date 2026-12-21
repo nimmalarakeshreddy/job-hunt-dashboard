@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:22:00-06:00",
+ "updatedAt": "2026-12-21T08:51:00-06:00",
  "jobs": [
   {
    "company": "Compass",
@@ -2500,6 +2500,56 @@
    "link": "https://www.linkedin.com/jobs/view/4502944218/",
    "status": "Applied",
    "datePosted": "2026-12-18"
+  },
+  {
+   "company": "Pippin Title",
+   "role": "Senior Frontend Engineer (Angular, TypeScript)",
+   "location": "United States (Remote)",
+   "pay": "",
+   "jobId": "4504134628",
+   "link": "https://www.linkedin.com/jobs/view/4504134628/",
+   "status": "Applied",
+   "datePosted": "2026-12-18"
+  },
+  {
+   "company": "Molex",
+   "role": "Senior Software Design Engineer - Web Applications",
+   "location": "Conway, AR (On-site)",
+   "pay": "",
+   "jobId": "4502558362",
+   "link": "https://www.linkedin.com/jobs/view/4502558362/",
+   "status": "Applied",
+   "datePosted": "2026-12-18"
+  },
+  {
+   "company": "Mirantis",
+   "role": "Senior Software Engineer, UI",
+   "location": "Raleigh, NC (Remote)",
+   "pay": "",
+   "jobId": "4504141692",
+   "link": "https://jobs.smartrecruiters.com/Mirantis/744000161110251-senior-software-engineer-ui",
+   "status": "Applied",
+   "datePosted": "2026-12-18"
+  },
+  {
+   "company": "Delta Air Lines",
+   "role": "Senior Software Development Engineer, UI",
+   "location": "Atlanta, GA (On-site)",
+   "pay": "",
+   "jobId": "4453268812",
+   "link": "https://www.linkedin.com/jobs/view/4453268812/",
+   "status": "Applied",
+   "datePosted": "2026-12-21"
+  },
+  {
+   "company": "Air Apps",
+   "role": "React Engineer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$80K-$144K",
+   "jobId": "4480072386",
+   "link": "https://www.linkedin.com/jobs/view/4480072386/",
+   "status": "Applied",
+   "datePosted": "2026-12-21"
   }
  ]
 }

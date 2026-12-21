@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:22:00-06:00",
+ "updatedAt": "2026-12-21T08:51:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -259,7 +259,7 @@
    "location": "New York, NY",
    "pay": "$103,200-$189,200",
    "dateApplied": "2026-12-16",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "5294066007",
    "link": "https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007",
    "resumeLabel": "Tailored - The Trade Desk Front-End Engineer II",
@@ -3899,6 +3899,66 @@
    "jobId": "4502944218",
    "link": "https://www.linkedin.com/jobs/view/4502944218/",
    "resumeLabel": "Tailored - Jack Software Engineer New York",
+   "resumeUrl": null
+  },
+  {
+   "company": "Pippin Title",
+   "role": "Senior Frontend Engineer (Angular, TypeScript)",
+   "location": "United States (Remote)",
+   "pay": "",
+   "dateApplied": "2026-12-18",
+   "status": "Applied",
+   "jobId": "4504134628",
+   "link": "https://www.linkedin.com/jobs/view/4504134628/",
+   "resumeLabel": "Tailored - Pippin Title Senior Frontend Engineer (Angular, TypeScript)",
+   "resumeUrl": null
+  },
+  {
+   "company": "Molex",
+   "role": "Senior Software Design Engineer - Web Applications",
+   "location": "Conway, AR (On-site)",
+   "pay": "",
+   "dateApplied": "2026-12-18",
+   "status": "Applied",
+   "jobId": "4502558362",
+   "link": "https://www.linkedin.com/jobs/view/4502558362/",
+   "resumeLabel": "Tailored - Molex Senior Software Design Engineer - Web Applications",
+   "resumeUrl": null
+  },
+  {
+   "company": "Mirantis",
+   "role": "Senior Software Engineer, UI",
+   "location": "Raleigh, NC (Remote)",
+   "pay": "",
+   "dateApplied": "2026-12-18",
+   "status": "Applied",
+   "jobId": "4504141692",
+   "link": "https://jobs.smartrecruiters.com/Mirantis/744000161110251-senior-software-engineer-ui",
+   "resumeLabel": "Tailored - Mirantis Senior Software Engineer, UI",
+   "resumeUrl": null
+  },
+  {
+   "company": "Delta Air Lines",
+   "role": "Senior Software Development Engineer, UI",
+   "location": "Atlanta, GA (On-site)",
+   "pay": "",
+   "dateApplied": "2026-12-21",
+   "status": "Applied",
+   "jobId": "4453268812",
+   "link": "https://www.linkedin.com/jobs/view/4453268812/",
+   "resumeLabel": "Tailored - Delta Air Lines Senior Software Development Engineer, UI",
+   "resumeUrl": null
+  },
+  {
+   "company": "Air Apps",
+   "role": "React Engineer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$80K-$144K",
+   "dateApplied": "2026-12-21",
+   "status": "Applied",
+   "jobId": "4480072386",
+   "link": "https://www.linkedin.com/jobs/view/4480072386/",
+   "resumeLabel": "Tailored - Air Apps React Engineer",
    "resumeUrl": null
   }
  ]
