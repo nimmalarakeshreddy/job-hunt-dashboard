@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:57:00-06:00",
+ "updatedAt": "2026-12-21T11:53:00-06:00",
  "jobs": [
   {
    "company": "Compass",
@@ -2610,6 +2610,46 @@
    "jobId": "4504591997",
    "link": "https://www.linkedin.com/jobs/view/4504591997/",
    "status": "Needs attention"
+  },
+  {
+   "company": "Stanford University",
+   "role": "Web Developer 2",
+   "location": "United States (Remote)",
+   "pay": "$111,035-$127,743",
+   "jobId": "1af1c8e906e4afd0",
+   "link": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/CX_1/job/202185",
+   "status": "Needs attention",
+   "datePosted": "2026-12-21"
+  },
+  {
+   "company": "Statusphere",
+   "role": "Full Stack Engineer",
+   "location": "United States (Remote)",
+   "pay": "$102,000-$120,000",
+   "jobId": "4504817900",
+   "link": "https://www.linkedin.com/jobs/view/4504817900/",
+   "status": "Needs attention",
+   "datePosted": "2026-12-21"
+  },
+  {
+   "company": "Excella",
+   "role": "Senior JavaScript Engineer",
+   "location": "Arlington, VA (Remote Flexible)",
+   "pay": "$116,900-$161,500",
+   "jobId": "4486580239",
+   "link": "https://www.linkedin.com/jobs/view/4486580239/",
+   "status": "Applied",
+   "datePosted": "2026-12-21"
+  },
+  {
+   "company": "Chalk",
+   "role": "Frontend Software Engineer",
+   "location": "San Francisco, CA (On-site)",
+   "pay": "$170,000-$280,000",
+   "jobId": "4406568149",
+   "link": "https://www.linkedin.com/jobs/view/4406568149/",
+   "status": "Applied",
+   "datePosted": "2026-12-21"
   }
  ]
 }
