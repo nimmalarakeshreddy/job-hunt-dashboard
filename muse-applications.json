@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:42:00-06:00",
+ "updatedAt": "2026-12-22T12:42:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -4175,6 +4175,30 @@
    "jobId": "R101",
    "link": "https://www.linkedin.com/jobs/view/4496546543/",
    "resumeLabel": "Tailored - Instrumental Front End Product Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Lean TECHniques",
+   "role": "Angular Engineer",
+   "location": "Remote (Iowa, US)",
+   "pay": "",
+   "dateApplied": "2026-12-22",
+   "status": "Applied",
+   "jobId": "4505413884",
+   "link": "https://www.linkedin.com/jobs/view/4505413884/",
+   "resumeLabel": "Tailored - Lean TECHniques Angular Engineer",
+   "resumeUrl": null
+  },
+  {
+   "company": "HTC Global Services",
+   "role": "React/Nodejs Developer",
+   "location": "Madison, WI (On-site)",
+   "pay": "",
+   "dateApplied": "2026-12-22",
+   "status": "Applied",
+   "jobId": "246183",
+   "link": "https://www.linkedin.com/jobs/view/4496272059/",
+   "resumeLabel": "Tailored - HTC Global Services React/Nodejs Developer",
    "resumeUrl": null
   }
  ]
