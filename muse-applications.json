@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:42:00-06:00",
+ "updatedAt": "2026-12-22T16:05:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -4199,6 +4199,18 @@
    "jobId": "246183",
    "link": "https://www.linkedin.com/jobs/view/4496272059/",
    "resumeLabel": "Tailored - HTC Global Services React/Nodejs Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "EnterpriseKC",
+   "role": "UI/UX Developer",
+   "location": "Leawood, KS (On-site)",
+   "pay": "",
+   "dateApplied": "2026-12-22",
+   "status": "Applied",
+   "jobId": "REQ-5343",
+   "link": "https://www.linkedin.com/jobs/view/4505465509/",
+   "resumeLabel": "Tailored - EnterpriseKC UI/UX Developer",
    "resumeUrl": null
   }
  ]

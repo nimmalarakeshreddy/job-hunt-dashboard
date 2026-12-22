@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:42:00-06:00",
+ "updatedAt": "2026-12-22T16:05:00-06:00",
  "jobs": [
   {
    "company": "Compass",
@@ -2778,6 +2778,16 @@
    "pay": "",
    "jobId": "246183",
    "link": "https://www.linkedin.com/jobs/view/4496272059/",
+   "status": "Applied",
+   "datePosted": "2026-12-22"
+  },
+  {
+   "company": "EnterpriseKC",
+   "role": "UI/UX Developer",
+   "location": "Leawood, KS (On-site)",
+   "pay": "",
+   "jobId": "REQ-5343",
+   "link": "https://www.linkedin.com/jobs/view/4505465509/",
    "status": "Applied",
    "datePosted": "2026-12-22"
   }
