@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:05:00-06:00",
+ "updatedAt": "2026-12-23T11:16:00-06:00",
  "jobs": [
   {
    "company": "Compass",
@@ -2768,7 +2768,7 @@
    "pay": "",
    "jobId": "4505413884",
    "link": "https://www.linkedin.com/jobs/view/4505413884/",
-   "status": "Applied",
+   "status": "Rejected",
    "datePosted": "2026-12-22"
   },
   {
@@ -2790,6 +2790,16 @@
    "link": "https://www.linkedin.com/jobs/view/4505465509/",
    "status": "Applied",
    "datePosted": "2026-12-22"
+  },
+  {
+   "company": "Acumatica",
+   "role": "Senior WordPress Developer (Software Developer)",
+   "location": "Bellevue, WA (Remote)",
+   "pay": "$120,000-$135,000",
+   "jobId": "4505964742",
+   "link": "https://www.linkedin.com/jobs/view/4505964742/",
+   "status": "Applied",
+   "datePosted": "2026-12-23"
   }
  ]
 }

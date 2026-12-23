@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:05:00-06:00",
+ "updatedAt": "2026-12-23T11:16:00-06:00",
  "applications": [
   {
    "company": "Compass",
@@ -3511,7 +3511,7 @@
    "location": "Iowa, United States (Remote)",
    "pay": "$80K-$120K",
    "dateApplied": "2026-12-15",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "4502696862",
    "link": "https://www.linkedin.com/jobs/view/4502696862/",
    "resumeLabel": "Tailored - Lean TECHniques Front End Engineer - React",
@@ -4183,7 +4183,7 @@
    "location": "Remote (Iowa, US)",
    "pay": "",
    "dateApplied": "2026-12-22",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "4505413884",
    "link": "https://www.linkedin.com/jobs/view/4505413884/",
    "resumeLabel": "Tailored - Lean TECHniques Angular Engineer",
@@ -4211,6 +4211,18 @@
    "jobId": "REQ-5343",
    "link": "https://www.linkedin.com/jobs/view/4505465509/",
    "resumeLabel": "Tailored - EnterpriseKC UI/UX Developer",
+   "resumeUrl": null
+  },
+  {
+   "company": "Acumatica",
+   "role": "Senior WordPress Developer (Software Developer)",
+   "location": "Bellevue, WA (Remote)",
+   "pay": "$120,000-$135,000",
+   "dateApplied": "2026-12-23",
+   "status": "Applied",
+   "jobId": "4505964742",
+   "link": "https://www.linkedin.com/jobs/view/4505964742/",
+   "resumeLabel": "Tailored - Acumatica Senior WordPress Developer",
    "resumeUrl": null
   }
  ]
