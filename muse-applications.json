@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:35:00-06:00",
+  "updatedAt": "2026-12-24T10:42:00-06:00",
   "applications": [
     {
       "company": "Compass",
@@ -4343,6 +4343,18 @@
       "jobId": "4505206250",
       "link": "https://www.linkedin.com/jobs/view/4505206250/",
       "resumeLabel": "Tailored - Ariyon Global Frontend Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Veridian Tech Solutions, Inc.",
+      "role": "Frontend Developer",
+      "location": "Richardson, TX (on-site, contract)",
+      "pay": "",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "4504482196",
+      "link": "https://www.linkedin.com/jobs/view/4504482196/",
+      "resumeLabel": "Tailored - Veridian Tech Solutions Frontend Developer",
       "resumeUrl": null
     }
   ]
