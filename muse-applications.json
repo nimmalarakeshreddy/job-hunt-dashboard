@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:05:00-06:00",
+  "updatedAt": "2026-12-24T09:35:00-06:00",
   "applications": [
     {
       "company": "Compass",
@@ -4235,6 +4235,114 @@
       "jobId": "4505126852",
       "link": "https://www.linkedin.com/jobs/view/4505126852/",
       "resumeLabel": "Tailored - AUTOSOL Software Developer Front End",
+      "resumeUrl": null
+    },
+    {
+      "company": "Rezifi",
+      "role": "React Engineer",
+      "location": "Remote, US",
+      "pay": "$150,000-$180,000",
+      "dateApplied": "2026-12-23",
+      "status": "Applied",
+      "jobId": "",
+      "link": "https://rezifi.com/careers/react-engineer-us",
+      "resumeLabel": "Tailored - Rezifi React Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "ServiceNow",
+      "role": "Software Engineer (Component Library/UI)",
+      "location": "San Diego, CA (Hybrid)",
+      "pay": "$113,100-$175,300",
+      "dateApplied": "2026-12-23",
+      "status": "Applied",
+      "jobId": "JBR0002971",
+      "link": "https://www.linkedin.com/jobs/view/4505607837/",
+      "resumeLabel": "Tailored - ServiceNow Software Engineer Component Library UI",
+      "resumeUrl": null
+    },
+    {
+      "company": "Tax Relief Advocates",
+      "role": "Front-End Software Developer",
+      "location": "Irvine, CA (On-site)",
+      "pay": "$105,000-$130,000",
+      "dateApplied": "2026-12-23",
+      "status": "Applied",
+      "jobId": "5519031008",
+      "link": "https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519031008",
+      "resumeLabel": "Tailored - Tax Relief Advocates Front-End Software Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Boston Scientific",
+      "role": "Software Developer III (Front End Developer)",
+      "location": "Maple Grove, MN (Hybrid)",
+      "pay": "$78,300-$148,800",
+      "dateApplied": "2026-12-23",
+      "status": "Applied",
+      "jobId": "639811",
+      "link": "https://bostonscientific.eightfold.ai/careers/apply?pid=563602814241848",
+      "resumeLabel": "Tailored - Boston Scientific Front End Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Clera",
+      "role": "Product Engineer",
+      "location": "United States (Remote)",
+      "pay": "$100,000-$225,000",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "95e9b4f2-46d2-4167-b37b-aeb61f6b094f",
+      "link": "https://jobs.ashbyhq.com/Clera/95e9b4f2-46d2-4167-b37b-aeb61f6b094f/application",
+      "resumeLabel": "Tailored - Clera Product Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Resource Innovations",
+      "role": "Senior Web Developer",
+      "location": "Chicago, IL (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "4488613638",
+      "link": "https://www.linkedin.com/jobs/view/4488613638",
+      "resumeLabel": "Tailored - Resource Innovations Senior Web Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Yamaha Motor Corporation, USA",
+      "role": "Software Engineer II - UI/UX",
+      "location": "Kennesaw, GA (On-site)",
+      "pay": "",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "4497679992",
+      "link": "https://www.linkedin.com/jobs/view/4497679992",
+      "resumeLabel": "Tailored - Yamaha Motor Corporation, USA Software Engineer II - UI/UX",
+      "resumeUrl": null
+    },
+    {
+      "company": "Aledade",
+      "role": "Software Engineer II- Front End",
+      "location": "Remote, United States",
+      "pay": "$124,000-$167,000",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+      "link": "https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+      "resumeLabel": "Tailored - Aledade Software Engineer II- Front End",
+      "resumeUrl": null
+    },
+    {
+      "company": "Ariyon Global",
+      "role": "Frontend Developer",
+      "location": "Remote, US",
+      "pay": "",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "4505206250",
+      "link": "https://www.linkedin.com/jobs/view/4505206250/",
+      "resumeLabel": "Tailored - Ariyon Global Frontend Developer",
       "resumeUrl": null
     }
   ]

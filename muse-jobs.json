@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:05:00-06:00",
+  "updatedAt": "2026-12-24T09:35:00-06:00",
   "jobs": [
     {
       "company": "Compass",
@@ -2810,6 +2810,106 @@
       "link": "https://www.linkedin.com/jobs/view/4505126852/",
       "status": "Applied",
       "datePosted": "2026-12-22"
+    },
+    {
+      "company": "Rezifi",
+      "role": "React Engineer",
+      "location": "Remote, US",
+      "pay": "$150,000-$180,000",
+      "jobId": "",
+      "link": "https://rezifi.com/careers/react-engineer-us",
+      "status": "Applied",
+      "datePosted": "2026-12-23"
+    },
+    {
+      "company": "ServiceNow",
+      "role": "Software Engineer (Component Library/UI)",
+      "location": "San Diego, CA (Hybrid)",
+      "pay": "$113,100-$175,300",
+      "jobId": "JBR0002971",
+      "link": "https://www.linkedin.com/jobs/view/4505607837/",
+      "status": "Applied",
+      "datePosted": "2026-12-23"
+    },
+    {
+      "company": "Tax Relief Advocates",
+      "role": "Front-End Software Developer",
+      "location": "Irvine, CA (On-site)",
+      "pay": "$105,000-$130,000",
+      "jobId": "5519031008",
+      "link": "https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519031008",
+      "status": "Applied",
+      "datePosted": "2026-12-23"
+    },
+    {
+      "company": "Boston Scientific",
+      "role": "Software Developer III (Front End Developer)",
+      "location": "Maple Grove, MN (Hybrid)",
+      "pay": "$78,300-$148,800",
+      "jobId": "639811",
+      "link": "https://bostonscientific.eightfold.ai/careers/apply?pid=563602814241848",
+      "status": "Applied",
+      "datePosted": "2026-12-23"
+    },
+    {
+      "company": "Clera",
+      "role": "Product Engineer",
+      "location": "United States (Remote)",
+      "pay": "$100,000-$225,000",
+      "jobId": "95e9b4f2-46d2-4167-b37b-aeb61f6b094f",
+      "link": "https://jobs.ashbyhq.com/Clera/95e9b4f2-46d2-4167-b37b-aeb61f6b094f/application",
+      "status": "Applied",
+      "datePosted": "2026-12-24"
+    },
+    {
+      "company": "Resource Innovations",
+      "role": "Senior Web Developer",
+      "location": "Chicago, IL (On-site)",
+      "pay": "",
+      "jobId": "4488613638",
+      "link": "https://www.linkedin.com/jobs/view/4488613638",
+      "status": "Applied",
+      "datePosted": "2026-12-24"
+    },
+    {
+      "company": "Yamaha Motor Corporation, USA",
+      "role": "Software Engineer II - UI/UX",
+      "location": "Kennesaw, GA (On-site)",
+      "pay": "",
+      "jobId": "4497679992",
+      "link": "https://www.linkedin.com/jobs/view/4497679992",
+      "status": "Applied",
+      "datePosted": "2026-12-24"
+    },
+    {
+      "company": "Aledade",
+      "role": "Software Engineer II- Front End",
+      "location": "Remote, United States",
+      "pay": "$124,000-$167,000",
+      "jobId": "c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+      "link": "https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+      "status": "Applied",
+      "datePosted": "2026-12-24"
+    },
+    {
+      "company": "Zillow",
+      "role": "Software Development Engineer, Full Stack",
+      "location": "Remote, United States",
+      "pay": "$132,400-$222,600",
+      "jobId": "P752253-1",
+      "link": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/details/Software-Development-Engineer--Full-Stack_P752253-1",
+      "status": "Needs attention",
+      "datePosted": "2026-12-24"
+    },
+    {
+      "company": "Rogue Fitness",
+      "role": "Front-end Developer",
+      "location": "Columbus, OH (On-site)",
+      "pay": "",
+      "jobId": "R-103156",
+      "link": "https://www.linkedin.com/jobs/view/4504931510",
+      "status": "Needs attention",
+      "datePosted": "2026-12-24"
     }
   ]
 }
