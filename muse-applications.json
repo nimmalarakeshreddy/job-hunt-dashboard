@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:42:00-06:00",
+  "updatedAt": "2026-12-24T13:06:00-06:00",
   "applications": [
     {
       "company": "Compass",
@@ -2011,7 +2011,7 @@
       "location": "Draper, UT (On-site)",
       "pay": "$88K-$114K/yr",
       "dateApplied": "2026-12-04",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "LinkedIn 4498250135",
       "link": "https://www.linkedin.com/jobs/view/4498250135/",
       "resumeLabel": "Tailored - AMH Software Engineer II",
@@ -4355,6 +4355,30 @@
       "jobId": "4504482196",
       "link": "https://www.linkedin.com/jobs/view/4504482196/",
       "resumeLabel": "Tailored - Veridian Tech Solutions Frontend Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "CVS Health",
+      "role": "Software Development Engineer (Front End & API)",
+      "location": "Remote, US",
+      "pay": "$72,100-$158,620",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "R1130735",
+      "link": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Connecticut/Software-Development-Engineer--Front-End---API-_R1130735/apply/applyManually",
+      "resumeLabel": "Tailored - CVS Health Software Development Engineer Front End API",
+      "resumeUrl": null
+    },
+    {
+      "company": "Everforth Apex",
+      "role": "Angular Developer",
+      "location": "Remote, US (Pittsburgh, PA listed, contract)",
+      "pay": "$45-$55/hour",
+      "dateApplied": "2026-12-24",
+      "status": "Applied",
+      "jobId": "3062361",
+      "link": "https://www.apexsystems.com/job/3062361_usa/angular-developer",
+      "resumeLabel": "Tailored - Everforth Apex Angular Developer",
       "resumeUrl": null
     }
   ]
