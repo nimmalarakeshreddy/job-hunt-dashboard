@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:33:00-06:00",
+  "updatedAt": "2026-12-28T11:41:00-06:00",
   "applications": [
     {
       "company": "Compass",
@@ -4403,6 +4403,18 @@
       "jobId": "88",
       "link": "https://wambi.bamboohr.com/careers/88",
       "resumeLabel": "Tailored - Wambi Full Stack Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Purple Drive Technologies",
+      "role": "React Developer",
+      "location": "Jersey City, NJ (on-site)",
+      "pay": "",
+      "dateApplied": "2026-12-28",
+      "status": "Applied",
+      "jobId": "4505810035",
+      "link": "https://www.linkedin.com/jobs/view/4505810035/",
+      "resumeLabel": "Tailored - Purple Drive Technologies React Developer",
       "resumeUrl": null
     }
   ]
