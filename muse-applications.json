@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:06:00-06:00",
+  "updatedAt": "2026-12-28T08:33:00-06:00",
   "applications": [
     {
       "company": "Compass",
@@ -90,8 +90,8 @@
       "role": "Senior WordPress Engineer - Marketing Platforms",
       "location": "New York, NY (On-site)",
       "pay": "$160,000-$240,000",
-      "dateApplied": "2026-12-17",
-      "status": "Blocked",
+      "dateApplied": "2026-12-18",
+      "status": "Rejected",
       "jobId": "4484623382",
       "link": "https://www.linkedin.com/jobs/view/4484623382/",
       "resumeLabel": "Tailored - Bloomberg Senior WordPress Engineer",
@@ -4099,7 +4099,7 @@
       "location": "San Mateo, CA (On-site)",
       "pay": "$130,000-$280,000",
       "dateApplied": "2026-12-22",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "5287692007",
       "link": "https://job-boards.greenhouse.io/verkada/jobs/5287692007",
       "resumeLabel": "Tailored - Verkada Senior Frontend Engineer - Fleet Management",
@@ -4351,7 +4351,7 @@
       "location": "Richardson, TX (on-site, contract)",
       "pay": "",
       "dateApplied": "2026-12-24",
-      "status": "Applied",
+      "status": "Rejected",
       "jobId": "4504482196",
       "link": "https://www.linkedin.com/jobs/view/4504482196/",
       "resumeLabel": "Tailored - Veridian Tech Solutions Frontend Developer",
@@ -4379,6 +4379,30 @@
       "jobId": "3062361",
       "link": "https://www.apexsystems.com/job/3062361_usa/angular-developer",
       "resumeLabel": "Tailored - Everforth Apex Angular Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "StockX",
+      "role": "Software Engineer (Front End)",
+      "location": "Detroit, MI (hybrid)",
+      "pay": "$120,000-$130,000",
+      "dateApplied": "2026-12-25",
+      "status": "Applied",
+      "jobId": "8942720002",
+      "link": "https://job-boards.greenhouse.io/stockx/jobs/8942720002",
+      "resumeLabel": "Tailored - StockX Software Engineer Front End",
+      "resumeUrl": null
+    },
+    {
+      "company": "Wambi",
+      "role": "Full Stack Developer - Remote",
+      "location": "Remote, US",
+      "pay": "$120,000-$180,000",
+      "dateApplied": "2026-12-25",
+      "status": "Applied",
+      "jobId": "88",
+      "link": "https://wambi.bamboohr.com/careers/88",
+      "resumeLabel": "Tailored - Wambi Full Stack Developer",
       "resumeUrl": null
     }
   ]
