@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:45:00-06:00",
+  "updatedAt": "2026-12-29T09:46:00-06:00",
   "applications": [
     {
       "company": "Compass",
@@ -4427,6 +4427,42 @@
       "jobId": "6e0b1349-c994-4b50-b55d-b113bcd26564",
       "link": "https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564",
       "resumeLabel": "Tailored - Arizent Front-End Product Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Accellor",
+      "role": "Senior Software Engineer - Frontend/Full Stack",
+      "location": "San Jose, CA (remote)",
+      "pay": "$120,000-$140,000",
+      "dateApplied": "2026-12-29",
+      "status": "Applied",
+      "jobId": "4505030243",
+      "link": "https://www.linkedin.com/jobs/view/4505030243/",
+      "resumeLabel": "Tailored - Accellor Senior Software Engineer Frontend",
+      "resumeUrl": null
+    },
+    {
+      "company": "Allied Solutions LLC",
+      "role": "Senior Front-end Engineer",
+      "location": "Carmel, IN",
+      "pay": "",
+      "dateApplied": "2026-12-29",
+      "status": "Applied",
+      "jobId": "R-011252",
+      "link": "https://www.linkedin.com/jobs/view/4498639708/",
+      "resumeLabel": "Tailored - Allied Solutions Senior Front-end Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "HTC Global Services",
+      "role": "Sr UI Developer",
+      "location": "Orlando, FL (hybrid)",
+      "pay": "",
+      "dateApplied": "2026-12-29",
+      "status": "Applied",
+      "jobId": "246295",
+      "link": "https://www.htcinc.com/job-detail/?jobcode=246295&board=177&board_type=30",
+      "resumeLabel": "Tailored - HTC Global Services Sr UI Developer",
       "resumeUrl": null
     }
   ]

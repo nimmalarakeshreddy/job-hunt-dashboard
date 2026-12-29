@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "jobs": [
     {
       "company": "Compass",
@@ -2950,6 +2950,46 @@
       "link": "https://www.linkedin.com/jobs/view/4505810035/",
       "status": "Applied",
       "datePosted": "2026-12-28"
+    },
+    {
+      "company": "Accellor",
+      "role": "Senior Software Engineer - Frontend/Full Stack",
+      "location": "San Jose, CA (remote)",
+      "pay": "$120,000-$140,000",
+      "datePosted": "2026-12-28",
+      "jobId": "4505030243",
+      "link": "https://www.linkedin.com/jobs/view/4505030243/",
+      "status": "Applied"
+    },
+    {
+      "company": "Remote Hunter",
+      "role": "Frontend Engineer, Product UI",
+      "location": "United States (remote)",
+      "pay": "$120,000-$150,000",
+      "datePosted": "2026-12-29",
+      "jobId": "4506218457",
+      "link": "https://www.linkedin.com/jobs/view/4506218457/",
+      "status": "Needs attention"
+    },
+    {
+      "company": "Allied Solutions LLC",
+      "role": "Senior Front-end Engineer",
+      "location": "Carmel, IN",
+      "pay": "",
+      "datePosted": "2026-12-29",
+      "jobId": "4498639708",
+      "link": "https://www.linkedin.com/jobs/view/4498639708/",
+      "status": "Applied"
+    },
+    {
+      "company": "HTC Global Services",
+      "role": "Sr UI Developer",
+      "location": "Orlando, FL (hybrid)",
+      "pay": "",
+      "datePosted": "2026-12-29",
+      "jobId": "4490983978",
+      "link": "https://www.linkedin.com/jobs/view/4490983978/",
+      "status": "Applied"
     }
   ]
 }
