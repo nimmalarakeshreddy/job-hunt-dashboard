@@ -4135,7 +4135,7 @@
    "location": "Southlake, TX (On-site)",
    "pay": "",
    "dateApplied": "2026-12-22",
-   "status": "Applied",
+   "status": "Rejected",
    "jobId": "5450153008",
    "link": "https://job-boards.greenhouse.io/fiberfirst/jobs/5450153008",
    "resumeLabel": "Tailored - FiberFirst UI/UX Developer",
@@ -4475,6 +4475,18 @@
    "jobId": "4491543548",
    "link": "https://www.linkedin.com/jobs/view/4491543548/",
    "resumeLabel": "Tailored - Paradigm Senior Software Engineer Front End",
+   "resumeUrl": null
+  },
+  {
+   "company": "Confido",
+   "role": "Senior Frontend Engineer",
+   "location": "New York, NY (on-site)",
+   "pay": "$200,000-$280,000",
+   "dateApplied": "2026-12-29",
+   "status": "Applied",
+   "jobId": "4438500734",
+   "link": "https://www.linkedin.com/jobs/view/4438500734/",
+   "resumeLabel": "Tailored - Confido Senior Frontend Engineer",
    "resumeUrl": null
   }
  ]
