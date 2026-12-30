@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "jobs": [
     {
       "company": "Compass",
@@ -2990,6 +2990,66 @@
       "jobId": "4490983978",
       "link": "https://www.linkedin.com/jobs/view/4490983978/",
       "status": "Applied"
+    },
+    {
+      "company": "Modern Language Association",
+      "role": "Senior Web Application Developer",
+      "location": "New York, NY (hybrid, primarily remote)",
+      "pay": "$105,000-$115,000",
+      "datePosted": "2026-12-30",
+      "jobId": "4505598957",
+      "link": "https://www.linkedin.com/jobs/view/4505598957/",
+      "status": "Applied"
+    },
+    {
+      "company": "Atash Enterprises, LLC",
+      "role": "Front end Web Developer",
+      "location": "Richmond, VA (hybrid)",
+      "pay": "",
+      "datePosted": "2026-12-30",
+      "jobId": "9172641",
+      "link": "https://www.dice.com/jobs?q=Frontend+Developer+React&location=United+States&postedDate=THREE&sort=date&selectedJobId=ef76d886-b0e2-486c-b745-3c4a414e9914",
+      "status": "Applied"
+    },
+    {
+      "company": "Boats Group",
+      "role": "Front End Senior Software Engineer",
+      "location": "Miami, FL (hybrid)",
+      "pay": "",
+      "datePosted": "2026-12-30",
+      "jobId": "4506858909",
+      "link": "https://www.linkedin.com/jobs/view/4506858909/",
+      "status": "Applied"
+    },
+    {
+      "company": "Pave",
+      "role": "Senior Software Engineer, Frontend, Market Pricing",
+      "location": "San Francisco, CA (hybrid)",
+      "pay": "$195,500-$264,500",
+      "datePosted": "2026-12-30",
+      "jobId": "4730134005",
+      "link": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4730134005",
+      "status": "Applied"
+    },
+    {
+      "company": "EITACIES Inc.",
+      "role": "React Developer",
+      "location": "Phoenix, AZ (on-site)",
+      "pay": "$60-$70/hr",
+      "datePosted": "2026-12-30",
+      "jobId": "3474962",
+      "link": "https://eitacies-inc.careerplug.com/jobs/3474962/apps/new",
+      "status": "Applied"
+    },
+    {
+      "company": "Progress Residential",
+      "role": "Website Engineer",
+      "location": "Tempe, AZ (on-site)",
+      "pay": "",
+      "datePosted": "2026-12-30",
+      "jobId": "4490810399",
+      "link": "https://www.linkedin.com/jobs/view/4490810399/",
+      "status": "Needs attention"
     }
   ]
 }

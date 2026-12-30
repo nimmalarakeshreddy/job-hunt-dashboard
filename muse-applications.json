@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:34:20.035696+00:00",
+  "updatedAt": "2026-12-30T15:27:10.115664+00:00",
   "applications": [
     {
       "company": "Compass",
@@ -4511,6 +4511,78 @@
       "jobId": "WD00099371",
       "link": "https://jobs.lenovo.com/en_US/careers/JobDetail?jobId=78117",
       "resumeLabel": "Tailored - Lenovo Web Front-End Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Haystack / DeepData Inc.",
+      "role": "Frontend Developer",
+      "location": "Remote, USA",
+      "pay": "",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "4506505930",
+      "link": "https://www.linkedin.com/jobs/view/4506505930/",
+      "resumeLabel": "Tailored - Haystack Frontend Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Modern Language Association",
+      "role": "Senior Web Application Developer",
+      "location": "New York, NY (hybrid, primarily remote)",
+      "pay": "$105,000-$115,000",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "4505598957",
+      "link": "https://www.linkedin.com/jobs/view/4505598957/",
+      "resumeLabel": "Tailored - Modern Language Association Senior Web Application Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Atash Enterprises, LLC",
+      "role": "Front end Web Developer",
+      "location": "Richmond, VA (hybrid)",
+      "pay": "",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "9172641",
+      "link": "https://www.dice.com/jobs?q=Frontend+Developer+React&location=United+States&postedDate=THREE&sort=date&selectedJobId=ef76d886-b0e2-486c-b745-3c4a414e9914",
+      "resumeLabel": "Tailored - Atash Enterprises Front end Web Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Boats Group",
+      "role": "Front End Senior Software Engineer",
+      "location": "Miami, FL (hybrid)",
+      "pay": "",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "4506858909",
+      "link": "https://www.linkedin.com/jobs/view/4506858909/",
+      "resumeLabel": "Tailored - Boats Group Front End Senior Software Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Pave",
+      "role": "Senior Software Engineer, Frontend, Market Pricing",
+      "location": "San Francisco, CA (hybrid)",
+      "pay": "$195,500-$264,500",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "4730134005",
+      "link": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4730134005",
+      "resumeLabel": "Tailored - Pave Senior Software Engineer Frontend",
+      "resumeUrl": null
+    },
+    {
+      "company": "EITACIES Inc.",
+      "role": "React Developer",
+      "location": "Phoenix, AZ (on-site)",
+      "pay": "$60-$70/hr",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "3474962",
+      "link": "https://eitacies-inc.careerplug.com/jobs/3474962/apps/new",
+      "resumeLabel": "Tailored - EITACIES React Developer",
       "resumeUrl": null
     }
   ]
