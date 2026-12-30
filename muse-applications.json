@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:08:30.333614Z",
+  "updatedAt": "2026-12-30T21:45:56.990902Z",
   "applications": [
     {
       "company": "Compass",
@@ -4644,6 +4644,18 @@
       "link": "https://www.dice.com/jobs?q=Front+End+Developer&location=United+States&postedDate=THREE&sort=postedDate&latitude=39.5385&longitude=-97.4826&countryCode=US&locationPrecision=Country&selectedJobId=d93de650-1f10-4a7d-ae65-667beb068f64",
       "resumeLabel": "Tailored - Smksoft Frontend Developer",
       "resumeUrl": null
+    },
+    {
+      "company": "SmartRent",
+      "dateApplied": "2026-12-30",
+      "jobId": "73181b9b4a52e640",
+      "link": "https://www.indeed.com/viewjob?jk=73181b9b4a52e640",
+      "location": "Phoenix, AZ (hybrid)",
+      "pay": "$105,000-$130,000",
+      "resumeLabel": "Tailored - SmartRent Senior Web Designer & Developer",
+      "resumeUrl": null,
+      "role": "Senior Web Designer & Developer",
+      "status": "Applied"
     }
   ]
 }
