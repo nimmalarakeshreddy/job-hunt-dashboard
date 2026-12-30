@@ -3080,6 +3080,16 @@
       "jobId": "1009597214400",
       "link": "https://www.glassdoor.com/job-listing/front-end-developer-the-publisher-desk-JV_KO0,19_KE20,38.htm?jl=1009597214400",
       "status": "Applied"
+    },
+    {
+      "company": "Smksoft",
+      "role": "Frontend Developer",
+      "location": "Vienna, VA (hybrid)",
+      "pay": "$75-$82/hr",
+      "datePosted": "2026-12-30",
+      "jobId": "9173325",
+      "link": "https://www.dice.com/jobs?q=Front+End+Developer&location=United+States&postedDate=THREE&sort=postedDate&latitude=39.5385&longitude=-97.4826&countryCode=US&locationPrecision=Country&selectedJobId=d93de650-1f10-4a7d-ae65-667beb068f64",
+      "status": "Applied"
     }
   ]
 }
