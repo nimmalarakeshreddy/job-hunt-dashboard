@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:44:34.005307+00:00",
+  "updatedAt": "2026-12-30T19:20:51.572940Z",
   "applications": [
     {
       "company": "Compass",
@@ -4607,6 +4607,30 @@
       "jobId": "26-02892",
       "link": "https://www.dice.com/jobs?q=Node%20React%20UI%20Developer%20Jacksonville",
       "resumeLabel": "Tailored - SGA Node/React UI Developer",
+      "resumeUrl": null
+    },
+    {
+      "company": "Progress Residential",
+      "role": "Website Engineer",
+      "location": "Tempe, AZ (on-site)",
+      "pay": "",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "4490810399",
+      "link": "https://www.linkedin.com/jobs/view/4490810399/",
+      "resumeLabel": "Tailored - Progress Residential Website Engineer",
+      "resumeUrl": null
+    },
+    {
+      "company": "The Publisher Desk",
+      "role": "Front End Developer",
+      "location": "Remote",
+      "pay": "",
+      "dateApplied": "2026-12-30",
+      "status": "Applied",
+      "jobId": "1009597214400",
+      "link": "https://www.glassdoor.com/job-listing/front-end-developer-the-publisher-desk-JV_KO0,19_KE20,38.htm?jl=1009597214400",
+      "resumeLabel": "Tailored - The Publisher Desk Front End Developer",
       "resumeUrl": null
     }
   ]
