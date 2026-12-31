@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:04:40.057792Z",
+  "updatedAt": "2026-12-31T15:13:13.728148Z",
   "jobs": [
     {
       "company": "Compass",
@@ -3120,6 +3120,16 @@
       "link": "https://www.linkedin.com/jobs/view/4430829554/",
       "status": "Applied",
       "datePosted": "2026-12-31"
+    },
+    {
+      "company": "UT Southwestern Medical Center",
+      "role": "Software Engineer, Clinical Informatics",
+      "location": "Dallas, TX (on-site)",
+      "pay": "Unstated",
+      "datePosted": "2026-12-29",
+      "jobId": "4505322402",
+      "link": "https://www.linkedin.com/jobs/view/4505322402/",
+      "status": "Needs attention"
     }
   ]
 }
