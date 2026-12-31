@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:45:49.802939Z",
+  "updatedAt": "2026-12-31T15:04:40.057792Z",
   "jobs": [
     {
       "company": "Compass",
@@ -3100,6 +3100,26 @@
       "pay": "$105,000-$130,000",
       "role": "Senior Web Designer & Developer",
       "status": "Applied"
+    },
+    {
+      "company": "American Industrial Transport - AITX",
+      "role": "Front End Software Engineer",
+      "location": "St. Louis, MO (on-site)",
+      "pay": "$130,000-$150,000",
+      "datePosted": "2026-12-30",
+      "jobId": "4505397684",
+      "link": "https://www.linkedin.com/jobs/view/4505397684",
+      "status": "Applied"
+    },
+    {
+      "company": "San Francisco Bay University",
+      "role": "Web Developer",
+      "location": "Fremont, CA (hybrid)",
+      "pay": "$45-$65/hr",
+      "jobId": "4430829554",
+      "link": "https://www.linkedin.com/jobs/view/4430829554/",
+      "status": "Applied",
+      "datePosted": "2026-12-31"
     }
   ]
 }
